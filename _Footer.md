@@ -1,1 +1,0 @@
-Se da la idea
