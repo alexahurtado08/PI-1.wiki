@@ -1,1 +1,0 @@
-Formulación de diagramas y requisitos 
