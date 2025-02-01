@@ -1,2 +1,1 @@
-1.Idea
-2.
+1.[week 1](https://github.com/alexahurtado08/PI-1/wiki/week-1)
