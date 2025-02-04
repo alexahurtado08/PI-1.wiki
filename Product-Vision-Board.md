@@ -1,1 +1,1 @@
-[[images/Product vision board.png]]
+[[images/Product vision board.JPEG]]
