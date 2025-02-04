@@ -1,1 +1,1 @@
-[[imagenes/Product vision board.JPEG]]
+![]([[imagenes/Product vision board.JPEG]])
