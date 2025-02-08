@@ -56,19 +56,19 @@ The development of SafeDesk aligns with university security requirements and reg
 SafeDesk is a digital security and IoT solution designed for academic environments to protect computing equipment from theft and unauthorized access. It has a web application which will be developed using the Django web framework. Bootstrap on the other hand, will provide an easy to use interface improving the managing efficiency of the product. Since there is a lot of critical data involved in a security system, we will be using  MySQL to have an organized and secure database. Our system involves helpful and vital features like a tracking system, IoT device communication and a real time alert model all of which will be developed using Arduino Cloud and external APIs provided by Google or OpenAI. Authentication will also be a very big part in our project, we are planning to incorporate an NFC system along with facial recognition in order to ensure security in our implementation.
 
 ### 1.3.2 Product functions
-**Notification System:** Detects unauthorized computer movements and sends alerts to security personnel.
+* **Notification System:** Detects unauthorized computer movements and sends alerts to security personnel.
 
-**Facial Recognition:** Verifies authorized personnel for maintenance-related removals.
+* **Facial Recognition:** Verifies authorized personnel for maintenance-related removals.
 
-**Geolocation Tracking:** Provides real-time computer location tracking via GPS.
+* **Geolocation Tracking:** Provides real-time computer location tracking via GPS.
 
-**User Management:** Manages profiles of authorized personnel.
+* **User Management:** Manages profiles of authorized personnel.
 
-**Access Control:** Secures system access with username and password authentication.
+* **Access Control:** Secures system access with username and password authentication.
 
-**Web Interface:** Enables system management and alert monitoring.
+* **Web Interface:** Enables system management and alert monitoring.
 
-**Audible Alerts:** Triggers warnings for unauthorized computer movements.
+* **Audible Alerts:** Triggers warnings for unauthorized computer movements.
 
 ### 1.3.3 User characterisitcs
 
@@ -110,6 +110,43 @@ The SafeDesk system is subject to various limitations that may affect its design
 
 ***
 # 2. References
+> **Examples of Input/Output Formats and Analysis Studies**
+**Input format:** Authorized user data for facial authentication (name, ID, position, photo in JPEG format).
+**Output format:** Alert notifications with the following content:
+json
+CopyEdit
+{
+"date": "2025-02-06",
+"time": "15:30",
+"location": "Classroom B101",
+"detected_user": "Unauthorized",
+"evidence_image": "Image_URL"
+}
+
+> **Background Information**
+
+* **System Purpose: **Protect university computer inventory through monitoring, alerts, and facial authentication.
+* **Expected Benefits: **Improved security and optimized hardware maintenance.
+
+> **Description of Problems the Software Will Solve**
+
+* **Prevent computer theft:** Immediate notification and device tracking.
+* **Maintenance Control:** Ensure that only authorized personnel handle computers.
+
+
+In terms of development, we will be using the following technologies and libraries. They can slightly change over time due to punctual needs found during development.
+**Django *
+* [https://docs.djangoproject.com/en/5.0/ ](https://docs.djangoproject.com/en/5.0/ )
+* Django-REST-framework (library-package)
+* [https://www.django-rest-framework.org/](https://www.django-rest-framework.org/)
+**HTML **
+[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+
+**CSS **
+[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+ 
+**JavaScript **
+[https://developer.mozilla.org/en-US/docs/Web/javascript](https://developer.mozilla.org/en-US/docs/Web/javascript)
 
 
 
