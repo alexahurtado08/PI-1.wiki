@@ -1,7 +1,5 @@
 # 1. Introduction
 
-***
-
 ## 1.1 Purpose
 
 ## 1.2 Scope
@@ -59,26 +57,66 @@ SafeDesk is a digital security and IoT solution designed for academic environmen
 
 ### 1.3.2 Product functions
 **Notification System:** Detects unauthorized computer movements and sends alerts to security personnel.
+
 **Facial Recognition:** Verifies authorized personnel for maintenance-related removals.
+
 **Geolocation Tracking:** Provides real-time computer location tracking via GPS.
-User Management: Manages profiles of authorized personnel.
+
+**User Management:** Manages profiles of authorized personnel.
+
 **Access Control:** Secures system access with username and password authentication.
+
 **Web Interface:** Enables system management and alert monitoring.
+
 **Audible Alerts:** Triggers warnings for unauthorized computer movements.
 
 ### 1.3.3 User characterisitcs
+
 ### 1.3.4 Limitations
+The SafeDesk system is subject to various limitations that may affect its design, implementation, and operation. 
+> a) **Regulatory Policies**
+* The system must comply with data protection regulations regarding biometric authentication (e.g., university privacy policies).
+* Facial recognition must adhere to ethical guidelines and ensure user privacy and consent.
+* NFC authentication must be securely encrypted to prevent unauthorized cloning or access.
+> **b) Hardware Limitations**
+* The facial recognition module requires cameras with a minimum of 720p resolution for accurate identification.
+* NFC authentication requires compatible card readers and RFID/NFC tags.
+* Devices must be connected to a stable power source to ensure continuous operation.
+> **c) Interfaces with Other Applications**
+* Compatibility with existing security management software is required.
+* The system must support integration with IoT tracking devices and sensors.
+> **d) Parallel Operation**
+* The system should not interfere with the normal operation of computers in the laboratory.
+**> e) Audit Functions**
+* The system must log all authentication attempts, unauthorized access attempts, and device movement history.
+* Audit logs must be stored securely.
+**> f) Control Functions**
+* The system should allow remote activation and deactivation of security measures.
+> **g) Signal Link Protocols**
+* Alerts must be sent via secure push notifications, SMS, or email.
+> **h) Quality Requirements**
+* The system must achieve a 99.5% uptime to ensure continuous security monitoring.
+> **i) Application Criticality**
+* SafeDesk is a high-priority security system for university equipment protection.
+> **j) Security and Protection Considerations**
+* Only authorized users can access the system with verified credentials.
+* Users must create strong passwords and administrators should change them periodically.
+> **k) Physical/Mental Considerations**
+* The system must be designed to minimize distractions and avoid interfering with normal classroom activities.
+* Facial recognition should work under various lighting conditions to ensure usability.
+
 
 ## 1.4 Definitions
 
+***
 # 2. References
 
+
+
 ***
-
-
 # 3. Specific requirements 
 
-***
+
 
 ## 3.1  External Interfaces
 ## 3.2 Functions
@@ -87,11 +125,11 @@ User Management: Manages profiles of authorized personnel.
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
 
-
+***
 # 4. Video
 
-***
 
+***
 # 5. Proyect management
 
-***
+
