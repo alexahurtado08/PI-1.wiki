@@ -127,8 +127,8 @@ CopyEdit
 
 > **Background Information**
 
-* **System Purpose: **Protect university computer inventory through monitoring, alerts, and facial authentication.
-* **Expected Benefits: **Improved security and optimized hardware maintenance.
+* **System Purpose:** Protect university computer inventory through monitoring, alerts, and facial authentication.
+* **Expected Benefits:** Improved security and optimized hardware maintenance.
 
 > **Description of Problems the Software Will Solve**
 
@@ -137,17 +137,19 @@ CopyEdit
 
 
 In terms of development, we will be using the following technologies and libraries. They can slightly change over time due to punctual needs found during development.
+
 **Django **
 * [https://docs.djangoproject.com/en/5.0/ ](https://docs.djangoproject.com/en/5.0/ )
 * Django-REST-framework (library-package)
 * [https://www.django-rest-framework.org/](https://www.django-rest-framework.org/)
-**HTML **
+
+**HTML**
 [https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
-**CSS **
+**CSS**
 [https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
  
-**JavaScript **
+**JavaScript**
 [https://developer.mozilla.org/en-US/docs/Web/javascript](https://developer.mozilla.org/en-US/docs/Web/javascript)
 
 
