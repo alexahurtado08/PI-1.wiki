@@ -135,22 +135,23 @@ CopyEdit
 * **Prevent computer theft:** Immediate notification and device tracking.
 * **Maintenance Control:** Ensure that only authorized personnel handle computers.
 
+> **Technologies and Libraries:**
 
 In terms of development, we will be using the following technologies and libraries. They can slightly change over time due to punctual needs found during development.
 
-**Django **
+**Django**
 * [https://docs.djangoproject.com/en/5.0/ ](https://docs.djangoproject.com/en/5.0/ )
 * Django-REST-framework (library-package)
 * [https://www.django-rest-framework.org/](https://www.django-rest-framework.org/)
 
 **HTML**
-[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+* [https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
 **CSS**
-[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+* [https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
  
 **JavaScript**
-[https://developer.mozilla.org/en-US/docs/Web/javascript](https://developer.mozilla.org/en-US/docs/Web/javascript)
+* [https://developer.mozilla.org/en-US/docs/Web/javascript](https://developer.mozilla.org/en-US/docs/Web/javascript)
 
 
 
@@ -162,9 +163,46 @@ In terms of development, we will be using the following technologies and librari
 ## 3.1  External Interfaces
 ## 3.2 Functions
 ## 3.3 Usability requirements
+* **US-01: Compact and Portable Design** – The system hardware could be small to facilitate installation in any computer room without taking up unnecessary space or affecting the mobility of university equipment.
+
+* **US-02: Memory and CPU Usage Optimization** – The application could minimize memory and processing consumption, ensuring efficient device performance.
+
+* **US-03: User-Friendly and Easy-to-Use Design** – The platform should have a clear and organized interface that facilitates navigation without requiring training.
+
+* **US-04: Easy Installation** – The system could have a simple and fast installation process that does not require advanced technical knowledge, allowing university staff to configure it in less than 30 minutes.
+  * Small
+  * Easy installation
+  * Low resource consumption
+  * Intuitive interface
+
+* **US-05: Function Identification and Accessibility**– All system functions must be clearly labeled and accessible within a few clicks or interactions.
+
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
+> **a) Compatibility with Existing Infrastructure**
+
+The system must integrate with the university's network and security infrastructure without requiring significant changes to existing equipment.
+
+
+> **b) Use of Specific Hardware**
+
+The monitoring devices must be compatible with NFC sensors and facial recognition cameras previously selected.
+
+
+> **c) Operating System Integration**
+
+The system should be designed to interact optimally with the operating systems on which it will run, leveraging the specific features of each platform.
+
+> **d) Maximum Response Time**
+
+All security alerts must be processed and sent within 2 seconds to ensure real-time response.
+
+
+> **e)System Availability**
+
+The system must guarantee 99.5% availability, ensuring minimal downtime.
+
 
 ***
 # 4. Video
