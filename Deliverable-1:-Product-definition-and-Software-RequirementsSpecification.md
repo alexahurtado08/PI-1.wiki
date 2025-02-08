@@ -1,0 +1,97 @@
+# 1. Introduction
+
+***
+
+## 1.1 Purpose
+
+## 1.2 Scope
+> **a) Software Products to be Developed**
+
+The SafeDesk system will include the following software components:
+1. Web Monitoring and Management Application: A centralized platform to view alerts, manage monitored devices, and access historical records.
+
+2. Facial Recognition and NFC Authentication System: Software for identifying and validating authorized users via facial recognition and/or NFC cards.
+
+3. Real-Time Alert Module: A notification service that will send alerts to university security personnel when a device is moved outside the permitted area.
+
+4. Device Tracking System: A geolocation feature to track the location of devices in case of theft attempts.
+
+5. API for IoT Device Communication: Middleware that enables integration between sensors, cameras, and the SafeDesk application.
+
+> **b) Software Functionality**
+
+The SafeDesk system is designed to prevent computer theft within university laboratories through the following key functions:
+
+* Continuous monitoring of device location within classrooms.
+* Automatic detection of unauthorized device movement.
+* Real-time alert notifications to security personnel.
+* Capture of photographic evidence of potential incidents via facial recognition.
+* Access control for devices using NFC or biometric authentication.
+* Tracking and locating devices in case of loss or theft.
+
+> **c) Application, Benefits, Objectives, and Goals**
+
+SafeDesk is a digital security and IoT solution designed for academic environments to protect computing equipment from theft and unauthorized access.
+
+**Benefits:**
+* Theft prevention: Detects and deters theft attempts in real time.
+* Automated security: Reduces the need for manual surveillance in laboratories.
+* Efficient access control: Ensures that only authorized personnel can use and move the devices.
+* Evidence backup: Captures images and data to facilitate the identification of intruders or theft attempts.
+* Improved asset management: Allows tracking and administration of devices from a centralized platform.
+
+**Objectives:**
+* Implement a real-time monitoring system for computing equipment in university classrooms.
+* Develop an immediate notification mechanism for unauthorized removal attempts.
+* Integrate a biometric and NFC authentication system to enhance security.
+* Ensure a response time of less than 2 seconds for security alerts.
+
+**Goals:**
+* Achieve a 90% accuracy rate in facial recognition to minimize false positives.
+* Reduce incidents of computer theft or loss by 80% within the first year of operation.
+
+d) Consistency with Higher-Level Specifications
+The development of SafeDesk aligns with university security requirements and regulations. It will ensure compatibility with the existing network infrastructure and comply with data privacy regulations regarding biometric information and device tracking.
+
+## 1.3 Prodcut overview 
+### 1.3.1 Product perspective
+SafeDesk is a digital security and IoT solution designed for academic environments to protect computing equipment from theft and unauthorized access. It has a web application which will be developed using the Django web framework. Bootstrap on the other hand, will provide an easy to use interface improving the managing efficiency of the product. Since there is a lot of critical data involved in a security system, we will be using  MySQL to have an organized and secure database. Our system involves helpful and vital features like a tracking system, IoT device communication and a real time alert model all of which will be developed using Arduino Cloud and external APIs provided by Google or OpenAI. Authentication will also be a very big part in our project, we are planning to incorporate an NFC system along with facial recognition in order to ensure security in our implementation.
+
+### 1.3.2 Product functions
+**Notification System:** Detects unauthorized computer movements and sends alerts to security personnel.
+**Facial Recognition:** Verifies authorized personnel for maintenance-related removals.
+**Geolocation Tracking:** Provides real-time computer location tracking via GPS.
+User Management: Manages profiles of authorized personnel.
+**Access Control:** Secures system access with username and password authentication.
+**Web Interface:** Enables system management and alert monitoring.
+**Audible Alerts:** Triggers warnings for unauthorized computer movements.
+
+### 1.3.3 User characterisitcs
+### 1.3.4 Limitations
+
+## 1.4 Definitions
+
+# 2. References
+
+***
+
+
+# 3. Specific requirements 
+
+***
+
+## 3.1  External Interfaces
+## 3.2 Functions
+## 3.3 Usability requirements
+## 3.4 Performance requirements
+## 3.5 Logical database requirements
+## 3.6 Design constraints
+
+
+# 4. Video
+
+***
+
+# 5. Proyect management
+
+***
