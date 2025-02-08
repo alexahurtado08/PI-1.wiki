@@ -135,7 +135,7 @@ CopyEdit
 
 
 In terms of development, we will be using the following technologies and libraries. They can slightly change over time due to punctual needs found during development.
-**Django *
+**Django **
 * [https://docs.djangoproject.com/en/5.0/ ](https://docs.djangoproject.com/en/5.0/ )
 * Django-REST-framework (library-package)
 * [https://www.django-rest-framework.org/](https://www.django-rest-framework.org/)
