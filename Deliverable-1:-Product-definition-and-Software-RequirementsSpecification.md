@@ -111,8 +111,10 @@ The SafeDesk system is subject to various limitations that may affect its design
 ***
 # 2. References
 > **Examples of Input/Output Formats and Analysis Studies**
+
 **Input format:** Authorized user data for facial authentication (name, ID, position, photo in JPEG format).
 **Output format:** Alert notifications with the following content:
+
 json
 CopyEdit
 {
