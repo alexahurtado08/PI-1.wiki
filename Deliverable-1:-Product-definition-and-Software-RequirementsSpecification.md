@@ -2,6 +2,13 @@
 
 ## 1.1 Purpose
 
+The project consists of developing an anti-theft system for a university to address the problem of stolen computers in computer rooms. The device will use radio frequency signals to detect when a computer leaves the room and will have an authentication system based on facial recognition with AI or NFC technology.
+
+Additionally, it will be connected to IoT to send real-time information, allowing security personnel to act quickly, such as locking the university doors if a computer is taken out of the room. A GPS system will also be included to track the device’s location.
+
+The purpose of the software is to improve university security, prevent theft, and ensure that there is no shortage of devices for students.
+
+
 ## 1.2 Scope
 > **a) Software Products to be Developed**
 
