@@ -78,6 +78,37 @@ SafeDesk is a digital security and IoT solution designed for academic environmen
 * **Audible Alerts:** Triggers warnings for unauthorized computer movements.
 
 ### 1.3.3 User characterisitcs
+## The Anti-Theft Security System
+
+The anti-theft security system is designed to be implemented in a university to prevent the theft of computers in computer rooms. The main user groups that will interact with the system in different ways include:
+
+## 1. Security Staff
+- **Education level:** Technical training or security certifications.  
+- **Experience:** Responsible for campus surveillance and monitoring, with experience in security but limited knowledge of advanced IoT systems.  
+- **Disabilities:** Visual or hearing impairments should be considered.  
+- **Technical experience:** Basic to intermediate. They need a clear interface to receive real-time alerts and act quickly in case of theft.  
+
+## 2. University Technical and Infrastructure Staff
+- **Education level:** Training in computer science, electronics, telecommunications, or related fields.  
+- **Experience:** Responsible for installing, configuring, and maintaining the security system.  
+- **Disabilities:** Visual, hearing, and motor impairments should be considered.  
+- **Technical experience:** Advanced. They manage IoT devices, integrate them into the university’s infrastructure, and fix technical issues.  
+
+## 3. Professors and Students (Computer Users)
+- **Education level:** Basic.  
+- **Experience:** Frequent use of computers in computer rooms for academic activities.  
+- **Disabilities:** They do not interact with the device.  
+- **Technical experience:** No advanced knowledge is required since they do not interact directly with the anti-theft system, only with the protected computers.  
+
+## Usability Requirements
+To ensure that the system works correctly within the university and that authorized users can interact with it efficiently, the following criteria must be met:
+
+- Simple and intuitive interface for security staff.  
+- Training and technical documentation for maintenance personnel.  
+- Accessibility for people with disabilities.  
+- Compatibility with university administrative and security systems.  
+- Maintenance without affecting the regular use of computers by students and professors.  
+
 
 ### 1.3.4 Limitations
 The SafeDesk system is subject to various limitations that may affect its design, implementation, and operation. 
