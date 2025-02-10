@@ -13,15 +13,15 @@ The purpose of the software is to improve university security, prevent theft, an
 > **a) Software Products to be Developed**
 
 The SafeDesk system will include the following software components:
-1. Web Monitoring and Management Application: A centralized platform to view alerts, manage monitored devices, and access historical records.
+1. **Web Monitoring and Management Application:** A centralized platform to view alerts, manage monitored devices, and access historical records.
 
-2. Facial Recognition and NFC Authentication System: Software for identifying and validating authorized users via facial recognition and/or NFC cards.
+2. **Facial Recognition and NFC Authentication System:** Software for identifying and validating authorized users via facial recognition and/or NFC cards.
 
-3. Real-Time Alert Module: A notification service that will send alerts to university security personnel when a device is moved outside the permitted area.
+3. **Real-Time Alert Module:** A notification service that will send alerts to university security personnel when a device is moved outside the permitted area.
 
-4. Device Tracking System: A geolocation feature to track the location of devices in case of theft attempts.
+4. **Device Tracking System:** A geolocation feature to track the location of devices in case of theft attempts.
 
-5. API for IoT Device Communication: Middleware that enables integration between sensors, cameras, and the SafeDesk application.
+5. **API for IoT Device Communication:** Middleware that enables integration between sensors, cameras, and the SafeDesk application.
 
 > **b) Software Functionality**
 
@@ -55,7 +55,8 @@ SafeDesk is a digital security and IoT solution designed for academic environmen
 * Achieve a 90% accuracy rate in facial recognition to minimize false positives.
 * Reduce incidents of computer theft or loss by 80% within the first year of operation.
 
-d) Consistency with Higher-Level Specifications
+> **d) Consistency with Higher-Level Specifications**
+
 The development of SafeDesk aligns with university security requirements and regulations. It will ensure compatibility with the existing network infrastructure and comply with data privacy regulations regarding biometric information and device tracking.
 
 ## 1.3 Prodcut overview 
@@ -78,38 +79,28 @@ SafeDesk is a digital security and IoT solution designed for academic environmen
 * **Audible Alerts:** Triggers warnings for unauthorized computer movements.
 
 ### 1.3.3 User characterisitcs
-## The Anti-Theft Security System
 
 The anti-theft security system is designed to be implemented in a university to prevent the theft of computers in computer rooms. The main user groups that will interact with the system in different ways include:
 
-## 1. Security Staff
+> a) Security Staff
 - **Education level:** Technical training or security certifications.  
 - **Experience:** Responsible for campus surveillance and monitoring, with experience in security but limited knowledge of advanced IoT systems.  
 - **Disabilities:** Visual or hearing impairments should be considered.  
 - **Technical experience:** Basic to intermediate. They need a clear interface to receive real-time alerts and act quickly in case of theft.  
 
-## 2. University Technical and Infrastructure Staff
+> b) University Technical and Infrastructure Staff
 - **Education level:** Training in computer science, electronics, telecommunications, or related fields.  
 - **Experience:** Responsible for installing, configuring, and maintaining the security system.  
 - **Disabilities:** Visual, hearing, and motor impairments should be considered.  
 - **Technical experience:** Advanced. They manage IoT devices, integrate them into the university’s infrastructure, and fix technical issues.  
 
-## 3. Professors and Students (Computer Users)
+> c) Professors and Students (Computer Users)
 - **Education level:** Basic.  
 - **Experience:** Frequent use of computers in computer rooms for academic activities.  
 - **Disabilities:** They do not interact with the device.  
 - **Technical experience:** No advanced knowledge is required since they do not interact directly with the anti-theft system, only with the protected computers.  
 
-## Usability Requirements
-To ensure that the system works correctly within the university and that authorized users can interact with it efficiently, the following criteria must be met:
-
-- Simple and intuitive interface for security staff.  
-- Training and technical documentation for maintenance personnel.  
-- Accessibility for people with disabilities.  
-- Compatibility with university administrative and security systems.  
-- Maintenance without affecting the regular use of computers by students and professors.  
-
-
+  
 ### 1.3.4 Limitations
 The SafeDesk system is subject to various limitations that may affect its design, implementation, and operation. 
 > a) **Regulatory Policies**
@@ -145,6 +136,22 @@ The SafeDesk system is subject to various limitations that may affect its design
 
 
 ## 1.4 Definitions
+
+* **AI:** Artificial Intelligence. In this case, we are referring to an external AI we are planning to use for the facial recognition part of our application.
+
+* **IoT:** Internet of Things. It is a net of devices and objects with internet connection which allow to send and receive data.
+
+* **API:** Application Programming Interface. Interface that brings an external given functionality or data to the application.
+
+* **Database:** Server where the application's data is stored for later reading in order to display something to the user or authentication.
+
+* **NFC:** Near Field Communication.  Technology based in electromagnetic induction and RFID used to transfer data wirelessly between close devices.
+
+* **RFID:** Radio Frequency Identification. Technology which allows objects to be identified using radio waves.
+
+* **GPS:** Global Positioning System. It is a space-based radio-navigation system that uses satellites to broadcast navigation signals. Used for the monitoring and control in the application.
+
+* **CPU usage:** Percentage of a computer's Central Processing Unit capacity that is being used to run the application.
 
 ***
 # 2. References
@@ -196,9 +203,57 @@ In terms of development, we will be using the following technologies and librari
 ***
 # 3. Specific requirements 
 
-
-
 ## 3.1  External Interfaces
+
+> Google Vision API
+
+* **Purpose:** Process facial recognition for user authentication.
+
+* **Input:** Image captured from the device’s camera.
+
+* **Output:** Identity confirmation with a percentage of accuracy.
+
+> SQL/MongoDB Database
+
+* **Purpose:** Store user information, access logs, and events.
+
+* **Input:** Authentication data, usage logs, and system configurations.
+
+* **Output:** Response with requested information for reports or validations.
+
+> SMTP Email Server/Push Notifications
+
+* **Purpose:** Send alerts and notifications about unauthorized access or system failures.
+
+* **Input:** Alert data (type, user, location).**
+
+* **Output:** Email or notification sent to the administrator.
+
+> Google Maps API (Optional)
+
+* **Purpose:** Display the location of devices if they are moved without authorization.
+
+* **Input:** Device geolocation data.
+
+* **Output:** Map location with a visual alert.
+
+> NFC/Bluetooth Protocol
+
+* **Purpose:** Allow authentication using NFC cards or paired devices.
+
+* **Input:** NFC card data or ID of an authorized Bluetooth device.
+
+* **Output:** Access validation.
+
+> Arduino Cloud IoT
+
+* **Purpose:** Monitor hardware security components such as motion sensors, tamper detection, and remote access control.
+
+* **Input:** Sensor data (e.g., movement, unauthorized device disconnection).
+
+* **Output:** Alerts and logs stored in the cloud, triggering notifications or automated security actions.
+
+
 ## 3.2 Functions
 ## 3.3 Usability requirements
 * **US-01: Compact and Portable Design** – The system hardware could be small to facilitate installation in any computer room without taking up unnecessary space or affecting the mobility of university equipment.
@@ -216,7 +271,30 @@ In terms of development, we will be using the following technologies and librari
 * **US-05: Function Identification and Accessibility**– All system functions must be clearly labeled and accessible within a few clicks or interactions.
 
 ## 3.4 Performance requirements
+
+* **PF-01: Terminal Support** – The system could support up to 50 computers being monitored simultaneously per network node.
+
+* **PF-02: Authentication Time** – Facial recognition or NFC processes should be completed in less than 3 minutes to avoid delays in operation.
+
+* **PF-03: Failure Recovery Time** – In the event of a critical failure, the could restore its operation in less than 60 seconds without manual intervention.
+
+* **PF-04: Maximum Server Load** – The server should be able to handle up to 1000 simultaneous alerts without the response time exceeding 5 seconds.
+
+* **PF-05: Network Consumption** – The system could use less than 1 Mbps of bandwidth per monitored device to ensure optimal operation on university networks.
+
 ## 3.5 Logical database requirements
+
+* **DB-01:** All authorized user profiles in the database shall have a unique identifier (ID number or email) to ensure data integrity and avoid duplicate records.
+
+* **DB-2:** SafeDesk administrators shall have the ability to query events stored in the database to generate reports and analyze security incidents.
+
+* **DB-03:** The Manager entity shall be linked to the Authentication entity, allowing verification of the manager's identity when performing actions on computers.
+
+* **BD-04:** The database shall be updated for the creation or modification of user-profiles and computer data.
+
+* **BD-5:** Caretakers should have access only to view alerts and mark events as attended to.
+
+
 ## 3.6 Design constraints
 > **a) Compatibility with Existing Infrastructure**
 
