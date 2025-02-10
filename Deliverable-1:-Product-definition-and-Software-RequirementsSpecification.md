@@ -185,8 +185,8 @@ CopyEdit
 In terms of development, we will be using the following technologies and libraries. They can slightly change over time due to punctual needs found during development.
 
 **Django**
-* [https://docs.djangoproject.com/en/5.0/ ](https://docs.djangoproject.com/en/5.0/ )
 * Django-REST-framework (library-package)
+* [https://docs.djangoproject.com/en/5.0/ ](https://docs.djangoproject.com/en/5.0/ )
 * [https://www.django-rest-framework.org/](https://www.django-rest-framework.org/)
 
 **HTML**
@@ -255,43 +255,48 @@ In terms of development, we will be using the following technologies and librari
 
 
 ## 3.2 Functions
+* **FN-01**- The safeDesk system shall be able to detect the proximity of the computers to the door using sensors.
+* **FN-02**- If a computer is taken out of the classroom then the safeDesk system shall be able to send an alert to the security of the university within 5 seconds.
+* **FN-03**- The safeDesk system should allow real-time geolocation of the computer in case of theft or unauthorized movement.
+* **FN-04**- If a computer is taken out of the classroom, the safeDesk system shall take a photograph of the person who removed the laptop.
+* **FN-05**- The safeDesk system shall have a database of authorized personnel for facial recognition.
+* **FN-06**- If a computer is taken out of the classroom, then the safeDesk system shall do a facial recognition of the authorized personnel within 3 minutes.
+* **FN-07**- If a computer is taken out of the classroom, the safeDesk system shall send the photograph of the person who stole the computer along with the security alert.
+* **FN-08**- The SafeDesk system shall generate an audible alert in the classroom when a computer is moved without authorization.
+* **FN-09**- The safeDesk system shall have wireless connectivity to send the notifications.
+* **FN-10**- The safeDesk system should register, delete, and, modify, profiles of authorized personnel. 
+* **FN-11**- The SafeDesk system shall provide a web interface for system management.
+* **FN-12**- The safedesk should allow access only to users who have a username and password.
+* **FN-13**- The safeDesk system must allow for the configuration of times when a computer can be removed. 
+* **FN-14**- The safeDesk system could store a history of alerts, including the date, time, location, and user identified in each event.
+* **FN-15**- The safeDesk system could register or delete computers.
+* **FN-16**- The SafeDesk system could display a confirmation message when an authorized user profile is registered, deleted, or modified.
+* **FN-17**- The SafeDesk could allow integration with messaging services such as telegram messages for alerts
+* **FN-18**-The SafeDesk system could send a notification each time an authorized user profile is created.
+* **FN-19**- The safeDesk system could store information regarding the registered computers, like date of purchase, model, and previous reparations.
+* **FN-20**-TheSafeDesk system should display the total number of registered user profiles.
+
 ## 3.3 Usability requirements
 * **US-01: Compact and Portable Design** – The system hardware could be small to facilitate installation in any computer room without taking up unnecessary space or affecting the mobility of university equipment.
-
 * **US-02: Memory and CPU Usage Optimization** – The application could minimize memory and processing consumption, ensuring efficient device performance.
-
 * **US-03: User-Friendly and Easy-to-Use Design** – The platform should have a clear and organized interface that facilitates navigation without requiring training.
-
 * **US-04: Easy Installation** – The system could have a simple and fast installation process that does not require advanced technical knowledge, allowing university staff to configure it in less than 30 minutes.
-  * Small
-  * Easy installation
-  * Low resource consumption
-  * Intuitive interface
-
 * **US-05: Function Identification and Accessibility**– All system functions must be clearly labeled and accessible within a few clicks or interactions.
 
 ## 3.4 Performance requirements
 
 * **PF-01: Terminal Support** – The system could support up to 50 computers being monitored simultaneously per network node.
-
 * **PF-02: Authentication Time** – Facial recognition or NFC processes should be completed in less than 3 minutes to avoid delays in operation.
-
 * **PF-03: Failure Recovery Time** – In the event of a critical failure, the could restore its operation in less than 60 seconds without manual intervention.
-
 * **PF-04: Maximum Server Load** – The server should be able to handle up to 1000 simultaneous alerts without the response time exceeding 5 seconds.
-
 * **PF-05: Network Consumption** – The system could use less than 1 Mbps of bandwidth per monitored device to ensure optimal operation on university networks.
 
 ## 3.5 Logical database requirements
 
 * **DB-01:** All authorized user profiles in the database shall have a unique identifier (ID number or email) to ensure data integrity and avoid duplicate records.
-
 * **DB-2:** SafeDesk administrators shall have the ability to query events stored in the database to generate reports and analyze security incidents.
-
 * **DB-03:** The Manager entity shall be linked to the Authentication entity, allowing verification of the manager's identity when performing actions on computers.
-
 * **BD-04:** The database shall be updated for the creation or modification of user-profiles and computer data.
-
 * **BD-5:** Caretakers should have access only to view alerts and mark events as attended to.
 
 
