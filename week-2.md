@@ -16,4 +16,14 @@ I was able to join the safeDesk proyect!
 Not a big problem, but I am catching up with my teamates.
 
 **What you have planned to this week?**
-Think about the requirements that could improve our proyect.
+Think about the requirements that could improve our protect.
+
+# Alexandra
+**What work did you complete last week?**
+Define the name and vision board of the project
+
+**Are you facing any problem or issues?**
+I'm not sure what functionality of artificial intelligence could fit our project.
+
+**What you have planned to this week?**
+I plan to work on my parts of delivery 1
