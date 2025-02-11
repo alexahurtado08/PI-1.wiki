@@ -1,1 +1,1 @@
-i. [Retrospective 1](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-1)
+1. [Retrospective 1](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-1)
