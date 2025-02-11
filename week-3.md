@@ -17,3 +17,12 @@ We had trouble completing the number of requirements we need to have in our proj
 
 **What you have planned to this week?**
 We agreed to finish the delivery this weekend in the virtual meetings and make the video on Monday.
+
+# ALEXANDRA
+**What work did you complete last week?**
+Complete some of my parts of delivery 1 and give feedback to my colleagues
+
+**Are you facing any problem or issues?**
+I had some problems completing all the necessary requirements.
+
+**What you have planned to this week?**I plan to meet with my team to finalize delivery details and make the video
