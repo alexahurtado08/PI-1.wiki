@@ -1,4 +1,4 @@
-**# MARIANA**
+# MARIANA
 **What work did you complete last week?**
 We formed teams, talked about the idea of ​​our project and did de proyect vision.
 
