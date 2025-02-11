@@ -18,7 +18,7 @@ Not a big problem, but I am catching up with my teamates.
 **What you have planned to this week?**
 Think about the requirements that could improve our protect.
 
-# Alexandra
+# ALEXANDRA
 **What work did you complete last week?**
 Define the name and vision board of the project
 
