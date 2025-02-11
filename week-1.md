@@ -17,3 +17,14 @@ I wasn´t sure who I was gonna work with.
 
 **What you have planned to this week?**
 I planned finding a nice team.
+
+
+# Alexandra 
+**What work did you complete last week?**
+As a group we propose an idea for our project
+
+**Are you facing any problem or issues?**
+We are not sure of the name and we have gaps in the project idea
+
+**What you have planned to this week?**
+I plan to define the idea of ​​the project well
