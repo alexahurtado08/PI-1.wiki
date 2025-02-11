@@ -327,9 +327,9 @@ The system must guarantee 99.5% availability, ensuring minimal downtime.
 
 ***
 # 4. Video
-
+[Video link](https://youtu.be/tSBbfhxJqms?si=9EW7y8G_7eg9C77B)
 
 ***
-# 5. Proyect management
-
+# 5. Project management
+This content can be found in the [Weekly](https://github.com/alexahurtado08/PI-1/wiki/Weekly) and [Retrospective 1](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-1) pages.
 
