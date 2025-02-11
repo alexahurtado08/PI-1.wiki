@@ -7,3 +7,13 @@ We didn´t know what name use for on our proyect.
 
 What you have planned to this week?
 We agreed to think of the name of the proyect.
+
+# ISABELLA
+What work did you complete last week?
+Unfortunately I was sick and couldn´t be present.
+
+Are you facing any problem or issues?
+I wasn´t sure who I was gonna work with.
+
+What you have planned to this week?
+I planned finding a nice team.
