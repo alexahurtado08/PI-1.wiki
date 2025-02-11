@@ -19,7 +19,7 @@ I wasn´t sure who I was gonna work with.
 I planned finding a nice team.
 
 
-# Alexandra 
+# ALEXANDRA
 **What work did you complete last week?**
 As a group we propose an idea for our project
 
