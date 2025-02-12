@@ -1,6 +1,6 @@
 # 1. Retrospective Delivery 1
-### **-What should we keep doing ?**(best practices)
-
+### **-What should we keep doing ?**
+(best practices)
 1. Face-to-face meetings which allow us to understand what we need to do, solve concerns we may have and organize our tasks so we can start working.
 2. Have constant communication via WhatsApp to see how our teammates are doing with their tasks so we can help each other out.
 
