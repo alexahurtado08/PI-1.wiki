@@ -1,4 +1,4 @@
-# 1. Retrospective 1
+# 1. Retrospective Delivery 1
 ### **What should we keep doing (best practices)?**
 
 1. Face-to-face meetings which allow us to understand what we need to do, solve concerns we may have and organize our tasks so we can start working.
@@ -12,4 +12,6 @@
 ### **What should we stop doing (process problems and bottlenecks)?**
 1. Checking the due date only once as this can cause confusion and errors in task planning.
 
-# 2. Restrospective 2
+# 2. Retrospective Delivery 2
+# 3. Retrospective Delivery 3
+# 4. Retrospective Delivery 4
