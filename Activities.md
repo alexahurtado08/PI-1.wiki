@@ -8,3 +8,13 @@ Is a service that includes a product for EAFIT which has to ensure the universit
 ## 3. Product Vision Board
 
 ![Product Vision Board](https://github.com/user-attachments/assets/f8984f98-031b-4e00-b239-22f4b132247e)
+
+## 4. Domain Model 
+
+![Domain Model](https://github.com/user-attachments/assets/1fca49d3-bf8b-4b0f-acdc-e44cdfb25240)
+
+## 5. Functional Requirements
+
+## 6. Elevator Pitch
+
+## 7. High Level Diagram
