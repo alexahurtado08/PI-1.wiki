@@ -38,3 +38,5 @@ Is a service that includes a product for EAFIT which has to ensure the universit
 ## 6. Elevator Pitch
 
 ## 7. High Level Diagram
+
+## 8. UI kit Activity
