@@ -27,7 +27,7 @@ I had some problems completing all the necessary requirements.
 
 **What you have planned to this week?**I plan to meet with my team to finalize delivery details and make the video
 
-#LUIS ANGEL NERIO
+# LUIS ANGEL NERIO
 **What work did you complete last week?**
 I completed my part of delivery 1 and also outlined some requirements.
 
