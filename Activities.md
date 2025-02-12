@@ -51,4 +51,6 @@ With SafeDesk, theft prevention becomes proactive. Security teams receive real-t
 
 ## 7. High Level Diagram
 
+![Diagrama de Contexto](https://github.com/user-attachments/assets/65ee7d94-f79c-4dce-ac57-1c37a64ec106)
+
 ## 8. UI kit Activity
