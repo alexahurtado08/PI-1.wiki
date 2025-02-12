@@ -1,5 +1,5 @@
 ## 1. Week 1
-# MARIANA
+### # MARIANA
 **What work did you complete last week?**
 We formed teams, talked about the idea of ​​our project and did de proyect vision.
 
@@ -9,7 +9,7 @@ We didn´t know what name use for on our proyect.
 **What you have planned to this week?**
 We agreed to think of the name of the proyect.
 
-# ISABELLA
+### # ISABELLA
 **What work did you complete last week?**
 Unfortunately I was sick and couldn´t be present.
 
@@ -20,7 +20,7 @@ I wasn´t sure who I was gonna work with.
 I planned finding a nice team.
 
 
-# ALEXANDRA
+### # ALEXANDRA
 **What work did you complete last week?**
 As a group we propose an idea for our project
 
@@ -30,7 +30,7 @@ We are not sure of the name and we have gaps in the project idea
 **What you have planned to this week?**
 I plan to define the idea of ​​the project well
 
-# LUIS ANGEL NERIO
+### # LUIS ANGEL NERIO
 **What work did you complete last week?** We defined the project idea, name, and challenges.
 
 **Are you facing any problem or issues?** We doubted the difficulties the project might have.
