@@ -36,7 +36,118 @@ I plan to define the idea of ​​the project well
 **Are you facing any problem or issues?** We doubted the difficulties the project might have.
 
 **What you have planned to this week?** Clearly define everything about the project.
+
 # 2. Week 2
+### MARIANA
+**What work did you complete last week? **
+We formed teams, talked about the idea of ​​our project and did the proyect vision.
+
+**Are you facing any problem or issues?**
+We have problems with what other things we want to add to our proyect for the requeriments and creating the wiki on github.
+
+**What you have planned to this week?**
+start the funcional requirements.
+
+### ISABELLA
+**What work did you complete last week?**
+I was able to join the safeDesk proyect!
+
+**Are you facing any problem or issues?**
+Not a big problem, but I am catching up with my teamates.
+
+**What you have planned to this week?**
+Think about the requirements that could improve our protect.
+
+### ALEXANDRA
+**What work did you complete last week?**
+Define the name and vision board of the project
+
+**Are you facing any problem or issues?**
+I'm not sure what functionality of artificial intelligence could fit our project.
+
+**What you have planned to this week?**
+I plan to work on my parts of delivery 1
+
+### LUIS ANGEL NERIO 
+**What work did you complete last week?**
+We defined the project idea and everything required.
+
+**Are you facing any problem or issues?**
+We had difficulties defining how to implement artificial intelligence.
+
+**What you have planned to this week?**
+We debated when to start delivery 1.
+
 # 3. Week 3
+### Mariana
+**What work did you complete last week?**
+We begin the requirements together and organized the wiki
+
+**Are you facing any problem or issues?**
+We had problems completing all the functional requirements but we did it.
+
+**What you have planned to this week?**
+We agreed to finish the delivery this weekend in the virtual meetings and make the video on Monday
+
+### Isabella
+**What work did you complete last week?**
+We discussed al the requirements our project needed.
+
+**Are you facing any problem or issues?**
+We had trouble completing the number of requirements we need to have in our project.
+
+**What you have planned to this week?**
+We agreed to finish the delivery this weekend in the virtual meetings and make the video on Monday.
+
+### ALEXANDRA
+**What work did you complete last week?**
+Complete some of my parts of delivery 1 and give feedback to my colleagues
+
+**Are you facing any problem or issues?**
+I had some problems completing all the necessary requirements.
+
+**What you have planned to this week?**I plan to meet with my team to finalize delivery details and make the video
+
+### LUIS ANGEL NERIO
+**What work did you complete last week?**
+I completed my part of delivery 1 and also outlined some requirements.
+
+**Are you facing any problem or issues?**
+We had difficulties defining all the necessary requirements.
+
+**What you have planned to this week?**
+We plan to finish the delivery with a virtual video.
+
 # 4. Week 4
+### ALEXANDRA
+**What work did you complete last week?**
+My team and I finalize delivery 1
+
+
+**Are you facing any problem or issues?**
+we had some problems with the final adjustments of the functional requirements, since we realized that we had some requirements that were too similar
+
+**What you have planned to this week?**
+For this week I plan to start working on the prioritized requirements for sprint 2
+
+### MARIANA
+**What work did you complete last week?**
+I finished my part of  delevery 1
+
+**Are you facing any problem or issues?**
+I have problems looking for all the sensors that we are gonna use on our project
+
+**What you have planned to this week?**
+working on the requirements for spring 2 and check that everything is fine on delevery 1
+
+
+### ISABELLA
+**What work did you complete last week?**
+I did the part of the deliverable 1 I was assigned and created de Deliverable 1 part of the wiki.
+
+**Are you facing any problem or issues?**
+I need to start looking the hardware we will be using.
+
+**What you have planned to this week?**
+I plan to check if the priority we established for our requirements is correct andn start workin on them.
 # 5. Week 5 
