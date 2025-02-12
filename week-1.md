@@ -29,7 +29,7 @@ We are not sure of the name and we have gaps in the project idea
 **What you have planned to this week?**
 I plan to define the idea of ​​the project well
 
-#LUIS ANGEL NERIO
+# LUIS ANGEL NERIO
 **What work did you complete last week?** We defined the project idea, name, and challenges.
 
 **Are you facing any problem or issues?** We doubted the difficulties the project might have.
