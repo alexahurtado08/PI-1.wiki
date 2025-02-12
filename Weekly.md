@@ -1,4 +1,4 @@
-## 1. Week 1
+# 1. Week 1
 ### MARIANA
 **What work did you complete last week?**
 We formed teams, talked about the idea of ​​our project and did de proyect vision.
@@ -36,7 +36,7 @@ I plan to define the idea of ​​the project well
 **Are you facing any problem or issues?** We doubted the difficulties the project might have.
 
 **What you have planned to this week?** Clearly define everything about the project.
-## 2. Week 2
-## 3. Week 3
-## 4. Week 4
-## 5. Week 5 
+# 2. Week 2
+# 3. Week 3
+# 4. Week 4
+# 5. Week 5 
