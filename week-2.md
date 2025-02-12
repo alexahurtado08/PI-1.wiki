@@ -27,3 +27,14 @@ I'm not sure what functionality of artificial intelligence could fit our project
 
 **What you have planned to this week?**
 I plan to work on my parts of delivery 1
+
+# LUIS ANGEL NERIO 
+**What work did you complete last week?**
+We defined the project idea and everything required.
+
+**Are you facing any problem or issues?**
+We had difficulties defining how to implement artificial intelligence.
+
+**What you have planned to this week?**
+We debated when to start delivery 1.
+
