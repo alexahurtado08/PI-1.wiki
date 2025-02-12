@@ -1,5 +1,5 @@
 # 1. Week 1
-### MARIANA
+### Mariana
 **What work did you complete last week?**
 We formed teams, talked about the idea of ​​our project and did de proyect vision.
 
@@ -9,7 +9,7 @@ We didn´t know what name use for on our proyect.
 **What you have planned to this week?**
 We agreed to think of the name of the proyect.
 
-### ISABELLA
+### Isabella
 **What work did you complete last week?**
 Unfortunately I was sick and couldn´t be present.
 
@@ -20,7 +20,7 @@ I wasn´t sure who I was gonna work with.
 I planned finding a nice team.
 
 
-### ALEXANDRA
+### Alexandra
 **What work did you complete last week?**
 As a group we propose an idea for our project
 
@@ -30,7 +30,7 @@ We are not sure of the name and we have gaps in the project idea
 **What you have planned to this week?**
 I plan to define the idea of ​​the project well
 
-### LUIS ANGEL NERIO
+### Luis Angel Nerio
 **What work did you complete last week?** We defined the project idea, name, and challenges.
 
 **Are you facing any problem or issues?** We doubted the difficulties the project might have.
@@ -38,7 +38,7 @@ I plan to define the idea of ​​the project well
 **What you have planned to this week?** Clearly define everything about the project.
 
 # 2. Week 2
-### MARIANA
+### Mariana
 **What work did you complete last week? **
 We formed teams, talked about the idea of ​​our project and did the proyect vision.
 
@@ -48,7 +48,7 @@ We have problems with what other things we want to add to our proyect for the re
 **What you have planned to this week?**
 start the funcional requirements.
 
-### ISABELLA
+### Isabella
 **What work did you complete last week?**
 I was able to join the safeDesk proyect!
 
@@ -58,7 +58,7 @@ Not a big problem, but I am catching up with my teamates.
 **What you have planned to this week?**
 Think about the requirements that could improve our protect.
 
-### ALEXANDRA
+### Alexandra
 **What work did you complete last week?**
 Define the name and vision board of the project
 
@@ -68,7 +68,7 @@ I'm not sure what functionality of artificial intelligence could fit our project
 **What you have planned to this week?**
 I plan to work on my parts of delivery 1
 
-### LUIS ANGEL NERIO 
+### Luis Angel Nerio
 **What work did you complete last week?**
 We defined the project idea and everything required.
 
@@ -99,7 +99,7 @@ We had trouble completing the number of requirements we need to have in our proj
 **What you have planned to this week?**
 We agreed to finish the delivery this weekend in the virtual meetings and make the video on Monday.
 
-### ALEXANDRA
+### Alexandra
 **What work did you complete last week?**
 Complete some of my parts of delivery 1 and give feedback to my colleagues
 
@@ -108,7 +108,7 @@ I had some problems completing all the necessary requirements.
 
 **What you have planned to this week?**I plan to meet with my team to finalize delivery details and make the video
 
-### LUIS ANGEL NERIO
+### Luis Angel Nerio
 **What work did you complete last week?**
 I completed my part of delivery 1 and also outlined some requirements.
 
@@ -119,7 +119,7 @@ We had difficulties defining all the necessary requirements.
 We plan to finish the delivery with a virtual video.
 
 # 4. Week 4
-### ALEXANDRA
+### Alexandra
 **What work did you complete last week?**
 My team and I finalize delivery 1
 
@@ -130,7 +130,7 @@ we had some problems with the final adjustments of the functional requirements, 
 **What you have planned to this week?**
 For this week I plan to start working on the prioritized requirements for sprint 2
 
-### MARIANA
+### Mariana
 **What work did you complete last week?**
 I finished my part of  delevery 1
 
@@ -141,7 +141,7 @@ I have problems looking for all the sensors that we are gonna use on our project
 working on the requirements for spring 2 and check that everything is fine on delevery 1
 
 
-### ISABELLA
+### Isabella
 **What work did you complete last week?**
 I did the part of the deliverable 1 I was assigned and created de Deliverable 1 part of the wiki.
 
