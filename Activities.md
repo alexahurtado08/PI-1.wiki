@@ -37,6 +37,18 @@ Is a service that includes a product for EAFIT which has to ensure the universit
 
 ## 6. Elevator Pitch
 
+Did you know that 80% of university equipment thefts go unresolved due to lack of real-time tracking? SafeDesk changes that. It’s an advanced security solution for EAFIT, combining a web application with IoT hardware to protect university computers in real time. Unlike traditional security cameras that only help after a theft, SafeDesk prevents incidents by detecting unauthorized movements and sending instant alerts to security personnel.
+
+Key Features:
+
+* Real-time monitoring with IoT sensors that detect unauthorized access.
+* Instant alerts with photos – Security staff receive a notification within seconds, including the photo of the person who removed the computer.
+* Facial recognition AI to identify unauthorized users and store their data.
+* Remote lockdown to immediately disable stolen devices.
+* Data-driven security insights for better protection and resource optimization.
+
+With SafeDesk, theft prevention becomes proactive. Security teams receive real-time alerts with critical evidence, allowing them to act immediately and ensure a safer university environment.
+
 ## 7. High Level Diagram
 
 ## 8. UI kit Activity
