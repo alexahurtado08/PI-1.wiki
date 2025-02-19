@@ -162,3 +162,4 @@ I was also assigned the elevator pitch.
 I was also assigned the elevator pitch.
 
 # 5. Week 5 
+we have the first spring we should out the titles of the requerementes and continue with the advances of the proyect.
