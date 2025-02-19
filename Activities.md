@@ -19,7 +19,7 @@ Is a service that includes a product for EAFIT which has to ensure the universit
 * FN-03- The safeDesk system should allow real-time geolocation of the computer in case of theft or unauthorized movement.
 * FN-04- If a computer is taken out of the classroom, the safeDesk system shall take a photograph of the person who removed the laptop.
 * FN-05- The safeDesk system shall have a database of authorized personnel for facial recognition.
-* FN-06- If a computer is taken out of the classroom, then the safeDesk system shall do a facial recognition of the authorized personnel within 3 minutes.
+* FN-06- The safeDesk system could store a history of alerts, including the date, time, location, and user identified in each event.
 * FN-07- If a computer is taken out of the classroom, the safeDesk system shall send the photograph of the person who stole the computer along with the security alert.
 * FN-08- The SafeDesk system shall generate an audible alert in the classroom when a computer is moved without authorization.
 * FN-09- The safeDesk system shall have wireless connectivity to send the notifications.
@@ -27,7 +27,7 @@ Is a service that includes a product for EAFIT which has to ensure the universit
 * FN-11- The SafeDesk system shall provide a web interface for system management.
 * FN-12- The safedesk should allow access only to users who have a username and password.
 * FN-13- The safeDesk system must allow for the configuration of times when a computer can be removed. 
-* FN-14- The safeDesk system could store a history of alerts, including the date, time, location, and user identified in each event.
+* FN-14- If a computer is taken out of the classroom, then the safeDesk system shall do a facial recognition of the authorized personnel within 3 minutes.
 * FN-15- The safeDesk system could register or delete computers.
 * FN-16- The SafeDesk system could display a confirmation message when an authorized user profile is registered, deleted, or modified.
 * FN-17- The SafeDesk could allow integration with messaging services such as telegram messages for alerts
