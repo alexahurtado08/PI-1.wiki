@@ -150,4 +150,15 @@ I need to start looking the hardware we will be using.
 
 **What you have planned to this week?**
 I plan to check if the priority we established for our requirements is correct andn start workin on them.
+
+### Luis Angel Nerio
+**What work did you complete last week?** I have completed Delivery 1.
+
+**Are you facing any problem or issues?**
+We will explore how we could implement the hardware to make it as optimal as possible.
+I was also assigned the elevator pitch.
+
+**What you have planned to this week?**
+I was also assigned the elevator pitch.
+
 # 5. Week 5 
