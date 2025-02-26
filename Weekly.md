@@ -175,7 +175,9 @@ This week I plan to make the necessary corrections and write the retrospective r
 # 5. Week 6
 ### Alexandra
 **What work did you complete last week?** The last week he carry out the support of sprint 1.
+
 **Are you facing any problem or issues?**
+so far I have had no problems
 
 **What you have planned to this week?**
 I plan to work on the IoT requirements that are prioritized for sprint 2
