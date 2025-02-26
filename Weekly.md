@@ -162,4 +162,12 @@ I was also assigned the elevator pitch.
 I was also assigned the elevator pitch.
 
 # 5. Week 5 
-we have the first spring we should out the titles of the requerementes and continue with the advances of the proyect.
+
+### Alexandra 
+**What work did you complete last week?** we carry out the support of sprint 1
+
+**Are you facing any problem or issues?**
+We found some changes that we must make in the structuring of some IoT requirements
+
+**What you have planned to this week?**
+This week I plan to work on developing the first requirements for sprint 2
