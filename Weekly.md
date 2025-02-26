@@ -164,10 +164,18 @@ I was also assigned the elevator pitch.
 # 5. Week 5 
 
 ### Alexandra 
-**What work did you complete last week?** we carry out the support of sprint 1
+**What work did you complete last week?** we we finalize details of delivery 1
 
 **Are you facing any problem or issues?**
 We found some changes that we must make in the structuring of some IoT requirements
 
 **What you have planned to this week?**
-This week I plan to work on developing the first requirements for sprint 2
+This week I plan to make the necessary corrections and write the retrospective report for sprint 1
+
+# 5. Week 6
+### Alexandra
+**What work did you complete last week?** The last week he carry out the support of sprint 1.
+**Are you facing any problem or issues?**
+
+**What you have planned to this week?**
+I plan to work on the IoT requirements that are prioritized for sprint 2
