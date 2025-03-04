@@ -176,12 +176,11 @@ This week I plan to make the necessary corrections and write the retrospective r
 **What work did you complete last week?** Practicing the elevator pitch
 
 
-**Are you facing any problem or issues?**Writing and perfecting the elevator pitch in English
+**Are you facing any problem or issues?** Writing and perfecting the elevator pitch in English
 
 
 
-**What you have planned to this week?**Tenemos planeado correjir algunos detalles de la entrega 1
-
+**What you have planned to this week?** We plan to fix some details in release 1
 
 # 5. Week 6
 ### Alexandra
