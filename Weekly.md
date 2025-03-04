@@ -172,6 +172,17 @@ We found some changes that we must make in the structuring of some IoT requireme
 **What you have planned to this week?**
 This week I plan to make the necessary corrections and write the retrospective report for sprint 1
 
+### Luis Angel Nerio 
+**What work did you complete last week?** Practicing the elevator pitch
+
+
+**Are you facing any problem or issues?**Writing and perfecting the elevator pitch in English
+
+
+
+**What you have planned to this week?**Tenemos planeado correjir algunos detalles de la entrega 1
+
+
 # 5. Week 6
 ### Alexandra
 **What work did you complete last week?** The last week he carry out the support of sprint 1.
@@ -181,3 +192,13 @@ so far I have had no problems
 
 **What you have planned to this week?**
 I plan to work on the IoT requirements that are prioritized for sprint 2
+
+### Luis Angel Nerio 
+**What work did you complete last week?** can complete the elevator pitch
+
+
+**Are you facing any problem or issues?**
+I had difficulties with the elevator pitch
+
+
+**What you have planned to this week?**Start making IoT hardware with the basics
