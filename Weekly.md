@@ -179,10 +179,18 @@ This week I plan to make the necessary corrections and write the retrospective r
 **Are you facing any problem or issues?** Writing and perfecting the elevator pitch in English
 
 
+**What you have planned to this week?** We plan to fix some details in release 1
+
+### Isabella Camacho 
+**What work did you complete last week?** I started our web application
+
+
+**Are you facing any problem or issues?** I didn´t face problems
+
 
 **What you have planned to this week?** We plan to fix some details in release 1
 
-# 5. Week 6
+# 6. Week 6
 ### Alexandra
 **What work did you complete last week?** The last week he carry out the support of sprint 1.
 
@@ -193,11 +201,19 @@ so far I have had no problems
 I plan to work on the IoT requirements that are prioritized for sprint 2
 
 ### Luis Angel Nerio 
-**What work did you complete last week?** can complete the elevator pitch
+**What work did you complete last week?** I could complete the elevator pitch
 
 
-**Are you facing any problem or issues?**
-I had difficulties with the elevator pitch
+**Are you facing any problem or issues?** I had difficulties with the elevator pitch
 
 
-**What you have planned to this week?**Start making IoT hardware with the basics
+**What you have planned to this week?** Start making IoT hardware with the basics
+
+### Isabella Camacho
+**What work did you complete last week?** I worked on my part for Sprint 1
+
+
+**Are you facing any problem or issues?** I didin´t face any problems
+
+
+**What you have planned to this week?**Start woring on Sprint 2
