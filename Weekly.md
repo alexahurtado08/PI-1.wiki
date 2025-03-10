@@ -207,13 +207,24 @@ I plan to work on the IoT requirements that are prioritized for sprint 2
 **Are you facing any problem or issues?** I had difficulties with the elevator pitch
 
 
-**What you have planned to this week?** Start making IoT hardware with the basics
+**What have you planned to this week?** Start making IoT hardware with the basics
 
 ### Isabella Camacho
 **What work did you complete last week?** I worked on my part for Sprint 1
 
 
-**Are you facing any problem or issues?** I didin´t face any problems
+**Are you facing any problem or issues?** I didn´t face any problems
 
 
-**What you have planned to this week?**Start woring on Sprint 2
+**What have you planned to this week?**Start working on Sprint 2
+
+
+# 6. Week 7
+### Alexandra
+**What work did you complete last week?** We define the tasks and sources of work for the requirements of sprint 2
+
+**Are you facing any problem or issues?**
+We had some difficulties finding some IoT devices needed for our requirements.
+
+**What have you planned to this week?**
+I plan to finish my requirements for sprint 2 and my part of delivery 2
