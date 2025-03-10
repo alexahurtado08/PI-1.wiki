@@ -228,3 +228,14 @@ We had some difficulties finding some IoT devices needed for our requirements.
 
 **What have you planned to this week?**
 I plan to finish my requirements for sprint 2 and my part of delivery 2
+
+### Mariana
+**What work did you complete last week?** We define our task for next week 
+
+**Are you facing any problem or issues?**
+We had trouble finding devices that we require for de MVP
+
+**What have you planned to this week?**
+I will do my part for spring 2
+
+
