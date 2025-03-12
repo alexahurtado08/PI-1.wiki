@@ -15,5 +15,6 @@ https://www.canva.com/design/DAGhYPLxIS8/eV3VFQL49bomnou1Judwmw/edit?utm_content
 
 # **4. Video**
 # **5. Project Managment**
-This content can be found in the [Weekly](https://github.com/alexahurtado08/PI-1/wiki/Weekly) and [Retrospective Delivery 2](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-Delivery-2) pages.
+
+This content can be found in the [Weekly](https://github.com/alexahurtado08/PI-1/wiki/Weekly) and [Retrospective reports](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-reports) pages.
 
