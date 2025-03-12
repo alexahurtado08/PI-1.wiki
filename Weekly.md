@@ -238,4 +238,13 @@ We had trouble finding devices that we require for de MVP
 **What have you planned to this week?**
 I will do my part for spring 2
 
+# 6. Week 8
+### Alexandra
+**What work did you complete last week?** Last week i finished my assignments for delivery 2.
+
+**Are you facing any problem or issues?**
+He have an issue with requirement number 4 due to the capability for an IoT device.
+
+**What have you planned to this week?** This week i plan to support my classmates in finalizing the submission and preparando my pitch for the next class.
+
 
