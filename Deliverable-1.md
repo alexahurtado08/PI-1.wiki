@@ -332,5 +332,5 @@ The system must guarantee 99.5% availability, ensuring minimal downtime.
 
 ***
 # 5. Project management
-This content can be found in the [Weekly](https://github.com/alexahurtado08/PI-1/wiki/Weekly) and [Retrospective 1](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-1) pages.
+This content can be found in the [Weekly](https://github.com/alexahurtado08/PI-1/wiki/Weekly) and [Retrospective Delivery 1](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-Delivery-1) pages.
 
