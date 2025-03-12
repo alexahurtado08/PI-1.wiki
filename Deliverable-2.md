@@ -3,8 +3,10 @@
 ## 1.1. Deployment Diagram
 
 ## 1.2. Component Diagram
+![WhatsApp Image 2025-03-11 at 7 16 31 PM](https://github.com/user-attachments/assets/0aa74035-eea9-4bd4-8dad-cf79c876a3db)
 
 ## 1.3. Data Model
+![WhatsApp Image 2025-03-11 at 12 59 29 PM](https://github.com/user-attachments/assets/eef6e740-4c58-4dd3-8fd1-1efd271bc7d9)
 
 # **2. Mockups**
 This mockup is a visualization of how we would like the view of our website to be.
