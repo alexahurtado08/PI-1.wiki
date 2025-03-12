@@ -246,5 +246,16 @@ I will do my part for spring 2
 He have an issue with requirement number 4 due to the capability for an IoT device.
 
 **What have you planned to this week?** This week i plan to support my classmates in finalizing the submission and preparando my pitch for the next class.
+### Mariana
+**What work did you complete last week?** I finished my assignments for delivery 2.
+
+**Are you facing any problem or issues?**
+we have an issue with the esp-cam for taking photos
+
+**What have you planned to this week?** I plan to the prepare everything for the spring for next week
+
+
+
+
 
 
