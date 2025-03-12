@@ -6,7 +6,7 @@
 
 ## 1.3. Data Model
 
-## 2. Mockups
+# 2. Mockups
 
-## 4. Video
+# 4. Video
 
