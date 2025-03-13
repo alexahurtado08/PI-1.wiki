@@ -39,7 +39,7 @@ I plan to define the idea of ​​the project well
 
 # 2. Week 2
 ### Mariana
-**What work did you complete last week? **
+**What work did you complete last week?**
 We formed teams, talked about the idea of ​​our project and did the proyect vision.
 
 **Are you facing any problem or issues?**
@@ -216,7 +216,7 @@ I plan to work on the IoT requirements that are prioritized for sprint 2
 **Are you facing any problem or issues?** I didn´t face any problems
 
 
-**What have you planned to this week?**Start working on Sprint 2
+**What have you planned to this week?** Start working on Sprint 2
 
 
 # 6. Week 7
@@ -246,6 +246,7 @@ I will do my part for spring 2
 He have an issue with requirement number 4 due to the capability for an IoT device.
 
 **What have you planned to this week?** This week i plan to support my classmates in finalizing the submission and preparando my pitch for the next class.
+
 ### Mariana
 **What work did you complete last week?** I finished my assignments for delivery 2.
 
@@ -253,6 +254,13 @@ He have an issue with requirement number 4 due to the capability for an IoT devi
 we have an issue with the esp-cam for taking photos
 
 **What have you planned to this week?** I plan to the prepare everything for the spring for next week
+
+### Isabella
+**What work did you complete last week?** I worked on the web page.
+
+**Are you facing any problem or issues?** We are looking for a way to improve the connection between the ESP and the cloud.
+
+**What have you planned to this week?** I plan to fix my diagram and responsabilities for Sprint 2.
 
 
 
