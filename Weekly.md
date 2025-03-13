@@ -238,6 +238,14 @@ We had trouble finding devices that we require for de MVP
 **What have you planned to this week?**
 I will do my part for spring 2
 
+### Isabella
+**What work did you complete last week?** I did the initial version of the diagram I have to do and started workin on my requirements.
+
+**Are you facing any problem or issues?** We had trouble finding the right devices and web tools to implement IoT in our project.
+
+**What have you planned to this week?** I plan to finish my part (diagram) and requirements of the delivery 2.
+
+I will do my part for spring 2
 # 6. Week 8
 ### Alexandra
 **What work did you complete last week?** Last week i finished my assignments for delivery 2.
