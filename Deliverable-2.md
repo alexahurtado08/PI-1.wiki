@@ -7,7 +7,7 @@
 ![components](https://github.com/user-attachments/assets/ccd6560b-371f-4277-aabb-4db94279afa7)
 
 ## 1.3. Data Model
-![Safedesk](https://github.com/user-attachments/assets/8c0583b2-528d-4b26-8013-cc0611f84950)
+![Safedesk (1)](https://github.com/user-attachments/assets/9488fbf4-00f9-46dc-9d27-12ba064b85b7)
 
 
 # **2. Mockups**
