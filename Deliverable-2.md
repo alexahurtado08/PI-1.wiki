@@ -7,7 +7,8 @@
 ![components](https://github.com/user-attachments/assets/ccd6560b-371f-4277-aabb-4db94279afa7)
 
 ## 1.3. Data Model
-![WhatsApp Image 2025-03-11 at 12 59 29 PM](https://github.com/user-attachments/assets/eef6e740-4c58-4dd3-8fd1-1efd271bc7d9)
+![Safedesk](https://github.com/user-attachments/assets/8c0583b2-528d-4b26-8013-cc0611f84950)
+
 
 # **2. Mockups**
 This mockup is a visualization of how we would like the view of our website to be.
