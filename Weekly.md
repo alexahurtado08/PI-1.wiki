@@ -181,7 +181,7 @@ This week I plan to make the necessary corrections and write the retrospective r
 
 **What you have planned to this week?** We plan to fix some details in release 1
 
-### Isabella Camacho 
+### Isabella 
 **What work did you complete last week?** I started our web application
 
 
@@ -209,7 +209,7 @@ I plan to work on the IoT requirements that are prioritized for sprint 2
 
 **What have you planned to this week?** Start making IoT hardware with the basics
 
-### Isabella Camacho
+### Isabella 
 **What work did you complete last week?** I worked on my part for Sprint 1
 
 
