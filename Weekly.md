@@ -249,11 +249,9 @@ I will do my part for spring 2
 ### Luis Nerio 
 **What work did you complete last week?** Advances in IoT by making connections and Arduino Cloud
 
-**Are you facing any problem or issues?**I had difficulties with part of the code
+**Are you facing any problem or issues?** I had difficulties with part of the code
 
 **What have you planned to this week?** Complete the IoT hardware to implement the camera
-
-
 
 
 
@@ -281,6 +279,12 @@ we have an issue with the esp-cam for taking photos
 
 **What have you planned to this week?** I plan to fix my diagram and responsabilities for Sprint 2.
 
+### Luis Nerio
+**What work did you complete last week?** Implement the camera in eps32
+
+**Are you facing any problem or issues?** Problems with power limitations in esp32, having to separate the esp32 into two of them
+
+**What have you planned to this week?** I will try to make a serial connection to have a single device in the IoT.
 
 
 
