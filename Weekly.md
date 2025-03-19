@@ -244,8 +244,19 @@ I will do my part for spring 2
 **Are you facing any problem or issues?** We had trouble finding the right devices and web tools to implement IoT in our project.
 
 **What have you planned to this week?** I plan to finish my part (diagram) and requirements of the delivery 2.
-
 I will do my part for spring 2
+
+### Luis Nerio 
+**What work did you complete last week?** Advances in IoT by making connections and Arduino Cloud
+
+**Are you facing any problem or issues?**I had difficulties with part of the code
+
+**What have you planned to this week?** Complete the IoT hardware to implement the camera
+
+
+
+
+
 # 6. Week 8
 ### Alexandra
 **What work did you complete last week?** Last week i finished my assignments for delivery 2.
