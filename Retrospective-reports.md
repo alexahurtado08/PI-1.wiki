@@ -15,5 +15,23 @@
 1. Checking the due date only once as this can cause confusion and errors in task planning.
 
 # 2. Retrospective Delivery 2
+### **What should we keep doing ?**
+(best practices)
+1. Face-to-face meetings which have been really helpful so far.
+2. Asking for help, specially with the IoT part of our project.
+3. Posting everything on the group chat.
+
+
+### **What should we start doing ?**
+(process improvements)
+1. Join our IoT advancements with our web page and database.
+2. Solve the memory space problems with our ESPs.
+3. Implement API to implement facial recognition in our project.
+
+
+### **What should we stop doing ?**
+(process problems and bottlenecks)
+1. Having our project divided into several parts that are not connected to each other.
+
 # 3. Retrospective Delivery 3
 # 4. Retrospective Delivery 4
