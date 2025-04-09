@@ -55,3 +55,14 @@ With SafeDesk, theft prevention becomes proactive. Security teams receive real-t
 
 
 ## 8. UI kit Activity
+
+## 9. Brand Manual
+
+###Logo
+![logo_safedesk](https://github.com/user-attachments/assets/7691b3dd-dfec-402f-8f18-bddcf4de7553)
+
+###Mission
+To protect university technological resources through an intelligent security solution based on IoT, facial recognition, enabling real-time monitoring, immediate response to theft attempts, and efficient device management.
+
+###Vision
+To become the leading security system for academic environments, recognized for our innovation, reliability, and adaptability to the evolving needs of educational institutions, ensuring safer and more protected learning spaces.
