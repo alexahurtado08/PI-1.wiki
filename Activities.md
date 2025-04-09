@@ -58,20 +58,24 @@ With SafeDesk, theft prevention becomes proactive. Security teams receive real-t
 
 ## 9. Brand Manual
 
-Logo
+###Logo
 
 ***
 
 ![logo_safedesk](https://github.com/user-attachments/assets/7691b3dd-dfec-402f-8f18-bddcf4de7553)
 
-Mission
+###Mission
 
 ***
 
 To protect university technological resources through an intelligent security solution based on IoT, facial recognition, enabling real-time monitoring, immediate response to theft attempts, and efficient device management.
 
-Vision
+###Vision
 
 ***
 
 To become the leading security system for academic environments, recognized for our innovation, reliability, and adaptability to the evolving needs of educational institutions, ensuring safer and more protected learning spaces.
+
+***
+###Color palette
+![AdobeColor-SafeDesk](https://github.com/user-attachments/assets/dd262b70-2b24-4a31-a2e0-d4284a7c0705)
