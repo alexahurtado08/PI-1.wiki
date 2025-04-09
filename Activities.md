@@ -89,3 +89,160 @@ To become the leading security system for academic environments, recognized for 
 ***
 
 ![AdobeColor-SafeDesk](https://github.com/user-attachments/assets/dd262b70-2b24-4a31-a2e0-d4284a7c0705)
+
+# 10 Usabilidad 
+***
+
+### Tarjeta de Usabilidad #1: Visibilidad del Estado del Sistema
+
+
+
+* **Idea Clave:** Mantenerse informado 📊
+
+* **¿Qué significa?** El sistema siempre debe comunicar al usuario lo que está ocurriendo (cargas, procesos, éxitos, errores) mediante retroalimentación clara y en tiempo razonable.
+
+* **Ejemplo:** Una barra de progreso al subir un archivo, un mensaje de "Correo enviado".
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #2: Utilizar el Lenguaje del Usuario
+
+
+
+* **Idea Clave:** Hablar claro 🗣️
+
+* **¿Qué significa?** Usar palabras y conceptos familiares para el usuario, no jerga técnica interna del sistema. La comunicación debe ser natural.
+
+* **Ejemplo:** Usar "Añadir al carrito" en vez de "Insertar ítem en contenedor temporal".
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #3: Control y Libertad para el Usuario
+
+
+
+* **Idea Clave:** Salidas de emergencia 🚪
+
+* **¿Qué significa?** Permitir a los usuarios deshacer acciones (como borrar algo) o salirse de un estado no deseado fácilmente. Dar control y opciones como "Cancelar" o "Deshacer".
+
+* **Ejemplo:** El botón "Deshacer" después de archivar un correo, o poder cancelar una descarga.
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #4: Consistencia y Estándares
+
+
+
+* **Idea Clave:** Seguir las reglas 📏
+
+* **¿Qué significa?** Mantener la coherencia dentro del propio sistema y seguir las convenciones de la plataforma (web, iOS, Android). Los usuarios no deben preguntarse si palabras o acciones diferentes significan lo mismo.
+
+* **Ejemplo:** Usar el mismo icono para la misma acción en todo el sitio, colocar la navegación principal siempre en el mismo lugar.
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #5: Prevención de Errores
+
+
+
+* **Idea Clave:** Mejor prevenir que curar 🛡️
+
+* **¿Qué significa?** Diseñar la interfaz de forma que se eviten los errores antes de que ocurran, o confirmar acciones potencialmente problemáticas.
+
+* **Ejemplo:** Deshabilitar un botón hasta que se llenen los campos necesarios, preguntar "¿Estás seguro de que quieres eliminar esto?".
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #6: Minimizar la Carga de Memoria (Reconocimiento sobre Recuerdo)
+
+
+
+* **Idea Clave:** No me hagas pensar (ni recordar) 🧠
+
+* **¿Qué significa?** Hacer visibles los elementos, acciones y opciones importantes. El usuario no debería tener que recordar información de una parte a otra de la interfaz.
+
+* **Ejemplo:** Mostrar los pasos de un proceso de pago, mantener el menú principal siempre visible.
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #7: Flexibilidad y Eficiencia de Uso
+
+
+
+* **Idea Clave:** Atajos para expertos 🚀
+
+* **¿Qué significa?** Ofrecer aceleradores (como atajos de teclado o gestos) para usuarios experimentados, permitiendo un uso más rápido. El sistema debe ser útil para novatos y expertos.
+
+* **Ejemplo:** Atajos como Ctrl+S para guardar, permitir personalizar barras de herramientas.
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #8: Diálogos Estéticos y Diseño Minimalista
+
+
+
+* **Idea Clave:** Menos es más ✨
+
+* **¿Qué significa?** Evitar mostrar información irrelevante o raramente necesaria. Cada elemento extra compite por la atención y reduce la visibilidad de lo importante.
+
+* **Ejemplo:** Interfaces limpias, centradas en la tarea principal, sin desorden visual.
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #9: Ayudar a Reconocer, Diagnosticar y Recuperarse de Errores
+
+
+
+* **Idea Clave:** Ayuda útil en errores 🛠️
+
+* **¿Qué significa?** Los mensajes de error deben ser claros (sin códigos), explicar el problema y sugerir una solución de forma constructiva.
+
+* **Ejemplo:** "Contraseña incorrecta. Inténtalo de nuevo o haz clic en 'Olvidé mi contraseña'" en lugar de "Error de autenticación".
+
+
+
+---
+
+
+
+### Tarjeta de Usabilidad #10: Ayuda y Documentación
+
+
+
+* **Idea Clave:** Ayuda fácil de encontrar ❓
+
+* **¿Qué significa?** Si se necesita ayuda, esta debe ser fácil de localizar, enfocada en las tareas del usuario, concisa y listar los pasos a seguir.
+
+* **Ejemplo:** Una sección de FAQ bien organizada, tooltips explicativos en iconos complejos, tutoriales paso a paso.
