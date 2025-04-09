@@ -357,7 +357,7 @@ isssues wiht the requiremnts of the IoT
 **Are you facing any problem or issues?**
 we have problems with the IoT
 
-**What have you planned to this week?** for this week i plan to search about the facial recognition
+**What have you planned to this week?** for this week i plan to search about the facial recognition, and the retrospective
 
 ### Mariana
 **What work did you complete last week?** I finish my task and help my classmates with the deliveey and we presented 
@@ -365,21 +365,20 @@ we have problems with the IoT
 **Are you facing any problem or issues?**
 we have an issue with facial recogntion and the 2 esp
 
-**What have you planned to this week?** I plan to look for a solution for the comsuption of the esp
+**What have you planned to this week?** I plan to look for a solution for the comsuption of the esp,and the retrospective of the past delivery
 
 ### Isabella
 **What work did you complete last week?** I worked on the web page and help my classmates with the delevery
 
 **Are you facing any problem or issues?** We still looking for a way to improve the connection between the ESP and the cloud.
 
-**What have you planned to this week?** I plan to avance on the web page with all the things that we learn on the workshop 3
-
+**What have you planned to this week?** I plan to avance on the web page with all the things that we learn on the workshop 3, and the retrospective of delevery 2
 ### Luis Nerio
 **What work did you complete last week?** Implement the camera in eps32 and try the facial recognition 
 
 **Are you facing any problem or issues?** Problems with the consuption of the two esp 
 
-**What have you planned to this week?** I will try to make a diferents conections and see if we can fix the problem
+**What have you planned to this week?** I will try to make a diferents conections and see if we can fix the problem, help to do the retrospective
 
 # 9. Week 12
 ### Alexandra
