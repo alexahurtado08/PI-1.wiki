@@ -62,7 +62,8 @@ With SafeDesk, theft prevention becomes proactive. Security teams receive real-t
 
 ***
 
-![logo_safedesk](https://github.com/user-attachments/assets/7691b3dd-dfec-402f-8f18-bddcf4de7553)
+![LogoSafeDesk](https://github.com/user-attachments/assets/f8b6d483-b566-4a69-be91-e9d2fb28ce27)
+
 
 ### Slogan 
 
