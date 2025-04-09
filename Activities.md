@@ -90,7 +90,7 @@ To become the leading security system for academic environments, recognized for 
 
 ![AdobeColor-SafeDesk](https://github.com/user-attachments/assets/dd262b70-2b24-4a31-a2e0-d4284a7c0705)
 
-# 10 Usabilidad 
+# 10. Usabilidad 
 ***
 
 ### Tarjeta de Usabilidad #1: Visibilidad del Estado del Sistema
@@ -103,7 +103,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** Una barra de progreso al subir un archivo, un mensaje de "Correo enviado".
 
-
+* **Nuestro proyecto:**🔐💻
+En este momento este principio no se ve reflejado en nuestra pagina web pero si en nuestro entorno IoT cuando se da notificación de que el sistema se activó, cuando llegan las notificaciones al telegram etc. La idea es implementarlo a la pagina web al momento de realizar la ingtregación.
 
 ---
 
@@ -120,6 +121,9 @@ To become the leading security system for academic environments, recognized for 
 * **Ejemplo:** Usar "Añadir al carrito" en vez de "Insertar ítem en contenedor temporal".
 
 
+* **Nuestro proyecto:**🔐💻
+Consideramos que actualmente esta tarejta si se esta aplicando en nuestro desarrollo ya que en toda la página web se usa un lenguaje natural y adecuado para el futuro publico objetivo de la misma, haciendola de facil entendimiento y bastante intuitiva.
+
 
 ---
 
@@ -135,6 +139,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** El botón "Deshacer" después de archivar un correo, o poder cancelar una descarga.
 
+* **Nuestro proyecto:**🔐💻
+En nuestro desarrollo esta tarjeta aun no esta implemnteada, sin embargo, consideramos que es una parte importante y planeamos implementarla en un futuro  por ejmplo con el team de confirmar la inscripción y eliminación de personal Autorizado o desactivación de alertas. 
 
 
 ---
@@ -151,7 +157,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** Usar el mismo icono para la misma acción en todo el sitio, colocar la navegación principal siempre en el mismo lugar.
 
-
+* **Nuestro proyecto:**🔐💻
+Actualmente nuestra platarforma solo esta en servidor local y de froma web, por ende esta tarjeta no se ha implementado, sin embargo lo ideal sería hacerlo de ser necesario en un futuro para mantener la coherencia de la misma. 
 
 ---
 
@@ -167,7 +174,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** Deshabilitar un botón hasta que se llenen los campos necesarios, preguntar "¿Estás seguro de que quieres eliminar esto?".
 
-
+* **Nuestro proyecto:**🔐💻
+Actualmente esta tarjeta aún no se implementa puesto que nuestro desarrollo aún es bastante basico, sin embargo en un futuro se podría implementar a acciones como agregar o eliminar Autorizados y desactivación de alertas. 
 
 ---
 
@@ -183,7 +191,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** Mostrar los pasos de un proceso de pago, mantener el menú principal siempre visible.
 
-
+* **Nuestro proyecto:** 🔐💻
+Consideramos que cumplimos con lo establecido en esta tarjeta, siempre procuramos tener una interfaz bastante intuitiva y con todas las herramientas necesarias a la vista del usuario en todo momento, sin necesidad de tener rutas extensas o complejas. 
 
 ---
 
@@ -199,6 +208,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** Atajos como Ctrl+S para guardar, permitir personalizar barras de herramientas.
 
+* **Nuestro proyecto:**🔐💻
+Actualmente no tenemos esta tarjeta implemnetada y la verdad no esta dentro de nuestras prioridades de desarrollo ya que es una herramienta que no consideramos tan necesaria o primordial para nuestro proyecto. 
 
 
 ---
@@ -215,7 +226,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** Interfaces limpias, centradas en la tarea principal, sin desorden visual.
 
-
+* **Nuestro proyecto:**🔐💻
+En lo que hemos desarrollado hemos procurado mantener una interfaz limpia, clara y concisa, pero manteniendo la amigabilidad y facil navegación para el usuario con el fin de brindarle una experiencia satisfactoria a la hora de navegar en la web. 
 
 ---
 
@@ -231,6 +243,8 @@ To become the leading security system for academic environments, recognized for 
 
 * **Ejemplo:** "Contraseña incorrecta. Inténtalo de nuevo o haz clic en 'Olvidé mi contraseña'" en lugar de "Error de autenticación".
 
+* **Nuestro proyecto:**🔐💻
+Esta tarejta aún no se encuentra implementada, sin embargo sería potecnialmente util en nuestro proyecto para el tema de contraseñas a la hora de inicio de sesión o con el tema de errores al intentar agregar un nuevo item a la base de datos. 
 
 
 ---
@@ -246,3 +260,8 @@ To become the leading security system for academic environments, recognized for 
 * **¿Qué significa?** Si se necesita ayuda, esta debe ser fácil de localizar, enfocada en las tareas del usuario, concisa y listar los pasos a seguir.
 
 * **Ejemplo:** Una sección de FAQ bien organizada, tooltips explicativos en iconos complejos, tutoriales paso a paso.
+
+* **Nuestro proyecto:**🔐💻
+
+Esta tarjeta aun no se implementa, sin embargo lo ideal es crear un apartado en la web donde se puedan encontrar posibles preguntas frecuentes, un video tutorial de uso y otras cosas.
+Aunque este desarrollo es para usuarios muy especificos consideramos que sería un plus y buena practica hacer esto. 
