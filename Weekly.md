@@ -287,6 +287,137 @@ we have an issue with the esp-cam for taking photos
 **What have you planned to this week?** I will try to make a serial connection to have a single device in the IoT.
 
 
+# 7. Week 9
+### Alexandra
+**What work did you complete last week?** i help my partners with their problems for the delivery
+
+**Are you facing any problem or issues?**
+He have an issue with the IoT device.
+
+**What have you planned to this week?** This week i plan to support my classmates in finalizing the submission 
+
+### Mariana
+**What work did you complete last week?** I finished my assignments for delivery 2.
+
+**Are you facing any problem or issues?**
+we have an issue with the esp-cam for taking photos
+
+**What have you planned to this week?** I plan to the prepare everything for the spring for next week
+
+### Isabella
+**What work did you complete last week?** I worked on the Iot
+
+**Are you facing any problem or issues?** We still looking for a way to improve the connection between the ESP and the cloud.
+
+**What have you planned to this week?** I plan to finish my task for next week
+
+### Luis Nerio
+**What work did you complete last week?** i still trying to implement the camera in eps32
+
+**Are you facing any problem or issues?** Problems with power limitations in esp32, having to separate the esp32 into two of them
+
+**What have you planned to this week?** I will try to make a serial connection to have a single device in the IoT.
+
+
+
+# 7. Week 10
+### Alexandra
+**What work did you complete last week?** i finished my assignments for delivery 2.
+
+**Are you facing any problem or issues?**
+we have problems with the camera
+**What have you planned to this week?**  my pitch for the next class.
+
+### Mariana
+**What work did you complete last week?** I finished my assignments for delivery 2.
+
+**Are you facing any problem or issues?**
+isssues wiht the requiremnts of the IoT
+
+**What have you planned to this week?** I plan to finish The web page
+
+### Isabella
+**What work did you complete last week?** I worked on the web page.
+
+**Are you facing any problem or issues?** We are looking for a way to improve the connection between the ESP and the camara
+
+**What have you planned to this week?** I plan to do the delivery 2 on time
+
+### Luis Nerio
+**What work did you complete last week?** Implement the camera in eps32 but it didnt work as i expected
+
+**Are you facing any problem or issues?** Problems with power limitations in esp32, and facial recognition 
+
+**What have you planned to this week?** I will try to make the facial reconigtion
+
+# 8. Week 11
+### Alexandra
+**What work did you complete last week?** Last week i presented the delivery 2
+
+**Are you facing any problem or issues?**
+we have problems with the IoT
+
+**What have you planned to this week?** for this week i plan to search about the facial recognition
+
+### Mariana
+**What work did you complete last week?** I finish my task and help my classmates with the deliveey and we presented 
+
+**Are you facing any problem or issues?**
+we have an issue with facial recogntion and the 2 esp
+
+**What have you planned to this week?** I plan to look for a solution for the comsuption of the esp
+
+### Isabella
+**What work did you complete last week?** I worked on the web page and help my classmates with the delevery
+
+**Are you facing any problem or issues?** We still looking for a way to improve the connection between the ESP and the cloud.
+
+**What have you planned to this week?** I plan to avance on the web page with all the things that we learn on the workshop 3
+
+### Luis Nerio
+**What work did you complete last week?** Implement the camera in eps32 and try the facial recognition 
+
+**Are you facing any problem or issues?** Problems with the consuption of the two esp 
+
+**What have you planned to this week?** I will try to make a diferents conections and see if we can fix the problem
+
+# 9. Week 12
+### Alexandra
+**What work did you complete last week?** Last week i finished my search of facial recogntion
+
+**Are you facing any problem or issues?**
+we still try it on the Iot
+
+**What have you planned to this week?** I plan to work on the delivery 3
+
+### Mariana
+**What work did you complete last week?** I search about the consuption of the esp
+
+**Are you facing any problem or issues?**
+we have an issue with the esps
+
+**What have you planned to this week?** I plan to work on the delivery and the requirements
+
+### Isabella
+**What work did you complete last week?** I worked on the web page.
+
+**Are you facing any problem or issues?** We are looking for a way to improve the connection between the ESP and the facial recognition
+
+**What have you planned to this week?** I plan to improve the web page and the requirements of the IoT
+
+### Luis Nerio
+**What work did you complete last week?** i search about my problem with the IoT
+
+**Are you facing any problem or issues?** Problems with power limitations in esp32, and facial recognition
+
+**What have you planned to this week?** I will try to make advance on the delivery
+
+
+
+
+
+
+
 
 
 
