@@ -29,5 +29,11 @@ To become the leading security system for academic environments, recognized for 
 # 5. Project managment
 
 ## 5.1 Backlog
-## 5.2 Weekly meetings 
+You can find it at this link
+https://github.com/users/alexahurtado08/projects/4
+
+## 5.2 Weekly meetings
+ 
 ## 5.3 Restrospective 
+You can find the retrospectives at this link
+https://github.com/alexahurtado08/PI-1/wiki/Retrospective-reports#3-retrospective-delivery-3
