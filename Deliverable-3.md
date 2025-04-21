@@ -5,7 +5,23 @@
 ## 1.3 Data Model
 
 # 2. Corporate image 
+### 2.1 Logo 
 
+![LogoSafeDesk](https://github.com/user-attachments/assets/58cbf158-a81d-4aad-abbe-3c62830dd22c)
+
+### 2.2 Slogan 
+"Smart security for a connected campus"
+
+### 2.3 Mision
+To protect university technological resources through an intelligent security solution based on IoT, facial recognition, enabling real-time monitoring, immediate response to theft attempts, and efficient device management.
+
+### 2.4 Vision
+To become the leading security system for academic environments, recognized for our innovation, reliability, and adaptability to the evolving needs of educational institutions, ensuring safer and more protected learning spaces.
+
+### 2.5 Color Palette
+![AdobeColor-SafeDesk](https://github.com/user-attachments/assets/691208a7-c1e9-410c-9a03-1aa6cac5783a)
+ 
+### 2.6 Main Interfaces
 # 3. Repository
 
 # 4. Video 
