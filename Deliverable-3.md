@@ -1,6 +1,13 @@
 # 1. Architecture & Data
 
 ## 1.1 Deployment Diagram
+![deployment_actual](https://github.com/user-attachments/assets/11f70fd4-71ed-4b7f-822d-4ae6f33d1b9b)
+These are the changes we made in our diagram:
+* Changed facial recognition functionality from Firebase to Colab using the facenet_pytorch library
+* Rearanged the connection between the ESPs and APIs
+* Updated gspread as a new library required in the system
+* Connected our administration app with Google Sheet via API
+
 ## 1.2 Component Diagram
 <img width="467" alt="image" src="https://github.com/user-attachments/assets/b39f9440-32d0-42b0-ab2d-7f5a15779098" />
 
