@@ -2,6 +2,8 @@
 
 ## 1.1 Deployment Diagram
 ## 1.2 Component Diagram
+<img width="467" alt="image" src="https://github.com/user-attachments/assets/b39f9440-32d0-42b0-ab2d-7f5a15779098" />
+Some changes were made to the name of the applications and the distribution of the requirements to make it more in line with the development carried out.
 ## 1.3 Data Model
 
 # 2. Corporate image 
