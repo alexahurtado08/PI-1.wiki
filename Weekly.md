@@ -411,7 +411,16 @@ we have an issue with the esps
 
 **What have you planned to this week?** I will try to make advance on the delivery
 
+# 10. Week 13
+### Alexandra
+**What work did you complete last week?** 
+Last week I finished my part of delivery 3. 
 
+**Are you facing any problem or issues?**
+I had some issues with the git hub repository but it was eventually resolved.
+
+**What have you planned to this week?** 
+I plan to continue researching hardware for geolocation requirements and improving the website.
 
 
 
