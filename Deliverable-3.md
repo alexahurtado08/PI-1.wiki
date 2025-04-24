@@ -60,6 +60,7 @@ Alerts
 ![image](https://github.com/user-attachments/assets/d88e00e8-d63b-4984-9007-13229087e0a9)
 
 Registered computers
+***
 ![image](https://github.com/user-attachments/assets/54cfff72-4bf1-437c-941f-c06f87b62a82)
 
 Authorized personnel
