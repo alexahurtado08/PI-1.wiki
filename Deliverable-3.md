@@ -16,7 +16,8 @@ Some changes were made to the name of the applications and the distribution of t
 ## 1.3 Data Model
 
 ![WhatsApp Image 2025-04-23 at 8 53 21 AM (1)](https://github.com/user-attachments/assets/fbca65fa-bf35-4d36-8084-e3d5623a8421)
-Se realizaron cambios en el contenido del diagrama
+This diagram had some changes because we updated our data model
+
 # 2. Corporate image 
 ### 2.1 Logo 
 
@@ -35,6 +36,41 @@ To become the leading security system for academic environments, recognized for 
 ![AdobeColor-SafeDesk](https://github.com/user-attachments/assets/691208a7-c1e9-410c-9a03-1aa6cac5783a)
  
 ### 2.6 Main Interfaces
+
+Landing page
+***
+![image](https://github.com/user-attachments/assets/9334c0dc-76ec-4914-b372-52c919014faf)
+
+About 
+***
+![image](https://github.com/user-attachments/assets/89d11fc4-fb16-4e37-8f3c-59dfd661e69b)
+
+Log In
+***
+![image](https://github.com/user-attachments/assets/e67d067e-7c58-421e-acdc-5fdc35c535fe)
+
+Home page (for registered user)
+***
+![image](https://github.com/user-attachments/assets/bf5399e9-9701-46a2-9a5f-6ab9de4ec67e)
+
+
+Alerts
+***
+![image](https://github.com/user-attachments/assets/d88e00e8-d63b-4984-9007-13229087e0a9)
+
+Registered computers
+![image](https://github.com/user-attachments/assets/54cfff72-4bf1-437c-941f-c06f87b62a82)
+
+Authorized personnel
+***
+![image](https://github.com/user-attachments/assets/04aecd82-d8c1-420a-b7bc-872a33d2bb11)
+
+Manage users
+***
+![image](https://github.com/user-attachments/assets/5b0a6986-16f9-499f-97d1-024dd3c13934)
+
+
+
 # 3. Repository
 
 # 4. Video 
