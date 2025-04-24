@@ -423,9 +423,34 @@ I had some issues with the git hub repository but it was eventually resolved.
 I plan to continue researching hardware for geolocation requirements and improving the website.
 
 ### Mariana
-### Isabella 
-### Luis
+**What work did you complete last week?** 
+I finished my work for delivery 3 and made the final touch ups for the profile management in our page.
 
+**Are you facing any problem or issues?**
+I strugled a bit managing the database of our project with github.
+
+**What have you planned to this week?** 
+I plan to research on how we can connect IoT with our database.
+
+### Isabella 
+**What work did you complete last week?** 
+I connected out IoT sensor with the web page and updated the deployment diagram for delivery 3.
+
+**Are you facing any problem or issues?**
+I am trying to find a way to connect our alarms with the photos taken by the ESP.
+
+**What have you planned to this week?** 
+I plan to find a solution to the issue mentioned before.
+
+### Luis
+**What work did you complete last week?** 
+I solved the problem with the limitation of the ESP´s RAM, this made posible to take photos when an alarm is activated. I also implemented facial recognition using Colab and a library.
+
+**Are you facing any problem or issues?**
+I am figuring out how to connect the database of the authorized personnel´s photos with the facial recognition AI.
+
+**What have you planned to this week?** 
+I plan to continue working with the IoT of our project.
 
 
 
