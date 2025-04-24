@@ -16,6 +16,7 @@ Some changes were made to the name of the applications and the distribution of t
 ## 1.3 Data Model
 
 ![WhatsApp Image 2025-04-23 at 8 53 21 AM (1)](https://github.com/user-attachments/assets/fbca65fa-bf35-4d36-8084-e3d5623a8421)
+
 This diagram had some changes because we updated our data model
 
 # 2. Corporate image 
