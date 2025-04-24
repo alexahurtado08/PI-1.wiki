@@ -219,7 +219,7 @@ I plan to work on the IoT requirements that are prioritized for sprint 2
 **What have you planned to this week?** Start working on Sprint 2
 
 
-# 6. Week 7
+# 7. Week 7
 ### Alexandra
 **What work did you complete last week?** We define the tasks and sources of work for the requirements of sprint 2
 
@@ -255,7 +255,7 @@ I will do my part for spring 2
 
 
 
-# 6. Week 8
+# 8. Week 8
 ### Alexandra
 **What work did you complete last week?** Last week i finished my assignments for delivery 2.
 
@@ -287,7 +287,7 @@ we have an issue with the esp-cam for taking photos
 **What have you planned to this week?** I will try to make a serial connection to have a single device in the IoT.
 
 
-# 7. Week 9
+# 9. Week 9
 ### Alexandra
 **What work did you complete last week?** i help my partners with their problems for the delivery
 
@@ -320,7 +320,7 @@ we have an issue with the esp-cam for taking photos
 
 
 
-# 7. Week 10
+# 10. Week 10
 ### Alexandra
 **What work did you complete last week?** i finished my assignments for delivery 2.
 
@@ -350,7 +350,7 @@ isssues wiht the requiremnts of the IoT
 
 **What have you planned to this week?** I will try to make the facial reconigtion
 
-# 8. Week 11
+# 11. Week 11
 ### Alexandra
 **What work did you complete last week?** Last week i presented the delivery 2
 
@@ -380,7 +380,7 @@ we have an issue with facial recogntion and the 2 esp
 
 **What have you planned to this week?** I will try to make a diferents conections and see if we can fix the problem, help to do the retrospective
 
-# 9. Week 12
+# 12. Week 12
 ### Alexandra
 **What work did you complete last week?** Last week i finished my search of facial recogntion
 
@@ -411,7 +411,7 @@ we have an issue with the esps
 
 **What have you planned to this week?** I will try to make advance on the delivery
 
-# 10. Week 13
+# 13. Week 13
 ### Alexandra
 **What work did you complete last week?** 
 Last week I finished my part of delivery 3. 
@@ -421,6 +421,10 @@ I had some issues with the git hub repository but it was eventually resolved.
 
 **What have you planned to this week?** 
 I plan to continue researching hardware for geolocation requirements and improving the website.
+
+### Mariana
+### Isabella 
+### Luis
 
 
 
