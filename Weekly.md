@@ -464,6 +464,36 @@ We are having some issues with the GPS requirement as they are a bit expensive.
 **What have you planned to this week?** 
 I plan to continue implementing the website and look for a solution or alternative for the GPS.
 
+### Mariana  
+**What work did you complete last week?**  
+I presented the user management system and database design during P1. The system structure was clear and complete.
+
+**Are you facing any problem or issues?**  
+The connection between the backend and IoT devices still needs improvement.
+
+**What have you planned to this week?**  
+Research secure methods to connect IoT devices directly to the database.
+
+### Isabella  
+**What work did you complete last week?**  
+I demonstrated the integration between our IoT sensor and the web interface, and explained the data flow in the system.
+
+**Are you facing any problem or issues?**  
+Our diagrams could have better illustrated the system architecture.
+
+**What have you planned to this week?**  
+Work on linking the photos taken by the ESP to the alert system and image storage.
+
+
+### Luis  
+**What work did you complete last week?**  
+I showed the facial recognition system using Colab and explained how it works. I also solved the RAM limitation on the ESP.
+
+**Are you facing any problem or issues?**  
+I’m still figuring out how to link the facial recognition with the authorized personnel database.
+
+**What have you planned to this week?**  
+Continue working on integrating facial recognition with the authorized personnel data.
 
 # 15. Week 15
 ### Alexandra
