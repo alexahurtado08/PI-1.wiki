@@ -453,8 +453,19 @@ I am figuring out how to connect the database of the authorized personnel´s pho
 I plan to continue working with the IoT of our project.
 
 
+# 14. Week 14
+### Alexandra
+**What work did you complete last week?** 
+Last week we held the exhibition of our delivery. 
+
+**Are you facing any problem or issues?**
+We are having some issues with the GPS requirement as they are a bit expensive.
+
+**What have you planned to this week?** 
+I plan to continue implementing the website and look for a solution or alternative for the GPS.
 
 
-
+# 15. Week 15
+### Alexandra
 
 
