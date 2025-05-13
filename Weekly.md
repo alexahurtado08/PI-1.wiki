@@ -498,4 +498,42 @@ Continue working on integrating facial recognition with the authorized personnel
 # 15. Week 15
 ### Alexandra
 
+**What work did you complete last week?**  
+Last week I finished searching for the hardware required to perform the geolocation functionality.
 
+**Are you facing any problem or issues?**  
+As a group and in agreement with the teacher, we decided not to implement the geolocation requirement since the cost of the hardware was a bit high, and we already had the number of required requirements developed, so it was not a big problem.
+
+**What have you planned to this week?**
+This week I plan to continue with some details of our page and my main task will be to deploy it.
+
+### Mariana 
+**What work did you complete last week?**  
+Last week I worked on 2 of the missing requirements for our project which were mostly about user notification.
+
+**Are you facing any problem or issues?**  
+Last week I didn't face any specific problems.
+
+**What have you planned to this week?**  
+This week I plan to work on the document required for the final delivery of our project.
+
+### Isabella
+
+**What work did you complete last week?**  
+I looked for some ideas and alternatives to implement the connection between the photos certified with the ESP and the authorized personnel database of our page.
+
+**Are you facing any problem or issues?**  
+In our GitHub repository, the changes I make appear as if I weren't a contributor to the repository, and we haven't been able to resolve that issue.
+
+**What have you planned to this week?**  
+This week I plan to work on integrating this photo taking and facial recognition with the system.
+
+### Luis 
+**What work did you complete last week?**  
+Last week Isabella and I came up with a possible idea for integrating the authorized personnel database with facial recognition.
+
+**Are you facing any problem or issues?**  
+We are still testing and detailing the integration of all our systems to the page and that has caused us some delays.
+
+**What have you planned to this week?**  
+This week I plan to work on our requirement to send a photo with the alert to Telegram and I plan to work on the option to disable the system when it is from an authorized person.
