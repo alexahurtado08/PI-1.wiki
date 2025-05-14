@@ -78,7 +78,7 @@ Manage users
 # 4. Video 
 You can find the video at this link:
 
-https://youtu.be/fYjIIV5sbcg?si=eeeuvuZNe1VEk0Hx
+https://youtu.be/CqL8YG4YwlU?si=cSU9h2gWCANZ4-A2
 
 # 5. Project managment
 
