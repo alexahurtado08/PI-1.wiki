@@ -71,3 +71,9 @@
   </tbody>
 </table>
 
+# 4. Repository
+# 5. Video 
+# 6. Project Management
+## 6.1 Backlog 
+## 6.2 Weekly Meetings
+## 6.3 Retrospective Reports 
