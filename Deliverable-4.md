@@ -73,13 +73,12 @@
 
 # 4. Repository
 # 5. Video 
+You can find the video at this link: 
 # 6. Project Management
 ## 6.1 Backlog 
-## 5.1 Backlog
-You can find it at this link
-https://github.com/users/alexahurtado08/projects/4
- 
+You can find it at this link:
+https://github.com/users/alexahurtado08/projects/4.
 ## 6.2 Weekly Meetings
 You can find the weekly reports in the [Weekly](https://github.com/alexahurtado08/PI-1/wiki/Weekly) page.
 ## 6.3 Retrospective Reports 
-You can find the retrospectives at [Retrospective Delivery 4](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-reports#3-retrospective-delivery-4)
+You can find the retrospectives at [Retrospective Delivery 4](https://github.com/alexahurtado08/PI-1/wiki/Retrospective-reports#3-retrospective-delivery-4). 
