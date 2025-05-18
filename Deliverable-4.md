@@ -31,3 +31,16 @@
     <tr><td>FN-20</td><td>System should display total number of registered user profiles.</td><td>Yes</td><td>Sprint 3</td></tr>
   </tbody>
 </table>
+
+# 2. System Desing
+## 2.1 Deployment View
+![Deployment](https://github.com/user-attachments/assets/d0a1571c-49e8-45b5-b26e-8c8e926d16fa)
+
+## 2.2 Implementation View 
+<img width="468" alt="Implementation" src="https://github.com/user-attachments/assets/914fb3b7-549c-46be-be91-d4435c620f69" />
+
+## 2.3 Data Model
+
+![Imagen4](https://github.com/user-attachments/assets/6b2a8087-11b9-4b24-b94a-243f45f6965a)
+
+
