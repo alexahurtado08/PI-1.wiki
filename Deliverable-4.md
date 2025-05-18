@@ -43,4 +43,31 @@
 
 ![Imagen4](https://github.com/user-attachments/assets/6b2a8087-11b9-4b24-b94a-243f45f6965a)
 
+# 3. Usability analysis
+<table border="1" cellspacing="0" cellpadding="5">
+  <thead>
+    <tr>
+      <th><b><u>Comment / Observation</u></b></th>
+      <th><b><u>Possible improvement action</u></b></th>
+      <th><b><u>Improvement implementation<br>(Yes / No)</u></b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
