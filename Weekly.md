@@ -537,3 +537,46 @@ We are still testing and detailing the integration of all our systems to the pag
 
 **What have you planned to this week?**  
 This week I plan to work on our requirement to send a photo with the alert to Telegram and I plan to work on the option to disable the system when it is from an authorized person.
+
+# 16. Week 16
+### Alexandra
+
+**What work did you complete last week?**  
+Last week I deployed our page in the AWS server.
+
+**Are you facing any problem or issues?**  
+For that week I didn't have any problem.
+
+**What have you planned to this week?**
+This week, I plan to organize our wiki for this deliverable, and help my team if they need something. 
+
+### Mariana 
+**What work did you complete last week?**  
+Last week, I finished the document for his deliverable. 
+
+**Are you facing any problem or issues?**  
+I didn't have any specific problem. 
+
+**What have you planned to this week?**  
+This week I plan to continue with some details of our page.
+
+### Isabella
+
+**What work did you complete last week?**  
+Last week I was working on integrating facial recognition with the website and I managed to make very good progress.
+
+**Are you facing any problem or issues?**  
+In our GitHub repository, the changes I make appear as if I weren't a contributor to the repository, and we haven't been able to resolve that issue.
+
+**What have you planned to this week?**  
+This week, I plan to continue working on the integration of facial recognition.
+
+### Luis 
+**What work did you complete last week?**  
+Last week, I completed the requirement that the photograph taken be sent along with the alert by telegram.
+
+**Are you facing any problem or issues?**  
+We are still testing and detailing the integration of all our systems to the page and that has caused us some delays.
+
+**What have you planned to this week?**  
+This week, I plan to work on the option to disable the system when it is from an authorized person.
