@@ -43,7 +43,9 @@
 
 ![Imagen4](https://github.com/user-attachments/assets/6b2a8087-11b9-4b24-b94a-243f45f6965a)
 
-# 3. Usability analysis
+#<h3>3. Usability analysis</h3>
+<p><em>[Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.]</em></p>
+
 <table border="1" cellspacing="0" cellpadding="5">
   <thead>
     <tr>
@@ -54,19 +56,58 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>button for non-administrators</td>
+      <td>Hide the buttons that non-administrators can’t use</td>
+      <td>No</td>
     </tr>
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>step by step for new users</td>
+      <td>Improve the readme to make the step-by-step instructions for accessing our service more intuitive.</td>
+      <td>Yes</td>
     </tr>
     <tr>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>change google sheet</td>
+      <td>They think that Google Sheets may not be enough at some point, and that a more powerful database could be changed.</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>English and Spanish messages</td>
+      <td>Change the notifications to English</td>
+      <td>Yes</td>
+    </tr>
+  </tbody>
+</table>
+<h3>3. Usability analysis</h3>
+<p><em>[Perform a usability analysis of the solution. Capture information of two or three users interacting with the solution and fill in the following table.]</em></p>
+
+<table border="1" cellspacing="0" cellpadding="5">
+  <thead>
+    <tr>
+      <th><b><u>Comment / Observation</u></b></th>
+      <th><b><u>Possible improvement action</u></b></th>
+      <th><b><u>Improvement implementation<br>(Yes / No)</u></b></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>button for non-administrators</td>
+      <td>Hide the buttons that non-administrators can’t use</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>step by step for new users</td>
+      <td>Improve the readme to make the step-by-step instructions for accessing our service more intuitive.</td>
+      <td>Yes</td>
+    </tr>
+    <tr>
+      <td>change google sheet</td>
+      <td>They think that Google Sheets may not be enough at some point, and that a more powerful database could be changed.</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>English and Spanish messages</td>
+      <td>Change the notifications to English</td>
+      <td>Yes</td>
     </tr>
   </tbody>
 </table>
