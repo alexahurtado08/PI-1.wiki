@@ -82,7 +82,7 @@
 # 4. Repository
 # 5. Video 
 You can find the video at this link: 
-https://youtu.be/yvyQa_Tna_k?si=x_NpoRqYw001Kkoz
+https://youtu.be/X8LTKIImM44?si=OSZCM_7QrOq300qN
 # 6. Project Management
 ## 6.1 Backlog 
 You can find it at this link:
